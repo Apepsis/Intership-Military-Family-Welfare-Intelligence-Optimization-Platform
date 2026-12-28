@@ -50,7 +50,7 @@ def load_budget_allocations(con, mef_agg_json):
     rows = json.loads(Path(mef_agg_json).read_text(encoding="utf-8"))
     df = pd.DataFrame({
         "department": [r["departamento_ejecutora"] or "SIN_DEPARTAMENTO" for r in rows],
-        "period": "2024",
+        "period": [f"2024-{int(r['mes_eje']):02d}" for r in rows],
         "function_name": [r["funcion"] or "SIN_FUNCION" for r in rows],
         "pim_soles": [r["pim_soles"] for r in rows],
         "devengado_soles": [r["devengado_soles"] for r in rows],

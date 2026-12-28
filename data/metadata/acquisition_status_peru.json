@@ -1,7 +1,8 @@
 {
-  "inei_poverty": {
+  "mef_siaf": {
     "status": "ok",
-    "rows": 260,
-    "out_path": "data/processed/inei_poverty_incidence_by_department_2015_2024.csv"
+    "rows_scanned": 1280000,
+    "groups": 3642,
+    "out_path": "data/processed/mef_siaf_2024_regional_sample.json"
   }
 }

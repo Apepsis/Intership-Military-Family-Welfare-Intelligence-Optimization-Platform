@@ -97,8 +97,11 @@ CREATE TABLE IF NOT EXISTS budget_allocations (
     period          VARCHAR NOT NULL,          -- "YYYY-MM"
     function_name   VARCHAR NOT NULL,
     pim_soles       DOUBLE NOT NULL CHECK (pim_soles >= 0),
-    devengado_soles DOUBLE NOT NULL CHECK (devengado_soles >= 0),
-    girado_soles    DOUBLE NOT NULL CHECK (girado_soles >= 0),
+    -- devengado/girado are NOT constrained to >= 0: real SIAF execution data
+    -- contains negative values from accounting reversions ("rectificaciones")
+    -- of prior-period entries, observed in the MEF sample (see acquire_peru.py).
+    devengado_soles DOUBLE NOT NULL,
+    girado_soles    DOUBLE NOT NULL,
     source_dataset  VARCHAR NOT NULL,
     source_rows     INTEGER,
     is_synthetic    BOOLEAN NOT NULL DEFAULT FALSE,

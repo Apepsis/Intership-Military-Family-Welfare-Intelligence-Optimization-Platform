@@ -62,9 +62,12 @@ beneficiary, case or personnel data appears anywhere in this repository.
   departmental monetary-poverty-incidence series (2015-2024) and a bounded sample of MEF's
   national budget-execution open data (regional-government spend only; see `DATASET_CARD.md`
   for exact coverage and the reason central-government/Defense rows were not isolated).
-- `budget_allocations` — synthetic, parametrized loosely on the *shape* (not the values) of
-  the MEF execution sample's PIM/devengado/girado structure, since no confirmed
-  welfare-specific allocation line was found.
+- `budget_allocations` — real data: a bounded (non-exhaustive) sample of MEF's national
+  SIAF budget-execution open data for FY2024, aggregated by department/month/function.
+  `is_synthetic=FALSE` throughout. It is regional-government spend only (no Defense-sector
+  rows were found in the sampled prefix; see `DATASET_CARD.md`) and carries no link to any
+  `service_programs` row, since no confirmed welfare-specific allocation line exists in it —
+  do not read it as Defense or military-welfare budget.
 
 ## 4. Scope boundary (repeated from the root README)
 
