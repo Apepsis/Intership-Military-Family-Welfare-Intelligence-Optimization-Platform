@@ -1,0 +1,34 @@
+[
+  {
+    "file": "08-decision-focused-learning.pdf",
+    "sha256": "4afea42b121e2e885417f52c818a8d0b9f3a2225ee176945b2743ab543b3fbf9",
+    "bytes": 7079069,
+    "source": "https://arxiv.org/abs/2307.13565v4",
+    "license": "CC BY 4.0",
+    "citation": "Mandi, J., Kotary, J., Berden, S., Mulamba, M., Bucarey, V., Guns, T., & Fioretto, F. (2024). Decision-focused learning: Foundations, state of the art, benchmark and future opportunities [Preprint v4]. arXiv. https://arxiv.org/abs/2307.13565v4"
+  },
+  {
+    "file": "10-simpy-discrete-event-simulation.pdf",
+    "sha256": "421b42b4a7ddb2bb9788b5d4c67dc6ff13f57d1ee261d11b7b49fa50154595a6",
+    "bytes": 715874,
+    "source": "https://arxiv.org/abs/2405.01562",
+    "license": "CC BY 4.0",
+    "citation": "Zinoviev, D. (2024). Discrete event simulation: It's easy with SimPy! [Preprint]. arXiv. https://arxiv.org/abs/2405.01562"
+  },
+  {
+    "file": "11-cp-sat-lp-solver.pdf",
+    "sha256": "ac42dc4c872ed3093d4cd5a196fa77713d09e8ad2d5c08f98258b255d3f27dd0",
+    "bytes": 331234,
+    "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2023.3",
+    "license": "CC BY 4.0",
+    "citation": "Perron, L., Didier, F., & Gay, S. (2023). The CP-SAT-LP solver (invited talk). In 29th International Conference on Principles and Practice of Constraint Programming (pp. 3:1\u20133:2). Schloss Dagstuhl. https://doi.org/10.4230/LIPIcs.CP.2023.3"
+  },
+  {
+    "file": "14-pyepo.pdf",
+    "sha256": "b5880bd7e69f9b54f621b29b2aea4988d52de773bc93455bcf3f3b8b9a53c0df",
+    "bytes": 2217270,
+    "source": "https://arxiv.org/abs/2206.14234v3",
+    "license": "CC BY 4.0",
+    "citation": "Tang, B., & Khalil, E. B. (2022). PyEPO: A PyTorch-based end-to-end predict-then-optimize library for linear and integer programming [Preprint; revised 2026]. arXiv. https://arxiv.org/abs/2206.14234"
+  }
+]
