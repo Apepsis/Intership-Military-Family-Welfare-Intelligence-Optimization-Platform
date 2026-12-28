@@ -5,7 +5,7 @@
     "budget": 5034,
     "method": "equal",
     "status": "feasible",
-    "time_s": 6.808000000546599e-05,
+    "time_s": 7.009000000124388e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -73,7 +73,7 @@
     "budget": 5034,
     "method": "proportional",
     "status": "feasible",
-    "time_s": 4.0378999983659014e-05,
+    "time_s": 3.7683000002175504e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -141,7 +141,7 @@
     "budget": 5034,
     "method": "greedy_none",
     "status": "optimal",
-    "time_s": 0.011080579999998008,
+    "time_s": 0.011053362000005507,
     "mip_gap": 0.0,
     "solver_objective": 5034.0,
     "slots": [
@@ -209,7 +209,7 @@
     "budget": 5034,
     "method": "greedy_expected",
     "status": "optimal",
-    "time_s": 0.005241715000011027,
+    "time_s": 0.005245565000002728,
     "mip_gap": 0.0,
     "solver_objective": 5034.0,
     "slots": [
@@ -277,7 +277,7 @@
     "budget": 5034,
     "method": "greedy_robust",
     "status": "optimal",
-    "time_s": 0.00032967499998903804,
+    "time_s": 0.0003289990000041598,
     "mip_gap": 0.0,
     "solver_objective": 5031.881278538813,
     "slots": [
@@ -345,7 +345,7 @@
     "budget": 7323,
     "method": "equal",
     "status": "feasible",
-    "time_s": 2.986399999826972e-05,
+    "time_s": 2.5456000003032386e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -413,7 +413,7 @@
     "budget": 7323,
     "method": "proportional",
     "status": "feasible",
-    "time_s": 2.441600000224753e-05,
+    "time_s": 2.3422999994693328e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -481,7 +481,7 @@
     "budget": 7323,
     "method": "greedy_none",
     "status": "optimal",
-    "time_s": 0.016143403000000944,
+    "time_s": 0.016022532000000922,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730594,
     "slots": [
@@ -549,7 +549,7 @@
     "budget": 7323,
     "method": "greedy_expected",
     "status": "optimal",
-    "time_s": 0.010277247000004763,
+    "time_s": 0.010196581000002425,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730594,
     "slots": [
@@ -617,7 +617,7 @@
     "budget": 7323,
     "method": "greedy_robust",
     "status": "optimal",
-    "time_s": 0.005336064000005081,
+    "time_s": 0.005314884000000575,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730594,
     "slots": [
@@ -685,7 +685,7 @@
     "budget": 7323,
     "method": "milp_none_mean",
     "status": "optimal",
-    "time_s": 0.030140785999975606,
+    "time_s": 0.029747450999998648,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730594,
     "slots": [
@@ -753,7 +753,7 @@
     "budget": 7323,
     "method": "milp_expected_mean",
     "status": "optimal",
-    "time_s": 0.041051374999995005,
+    "time_s": 0.04057461000000018,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730594,
     "slots": [
@@ -821,7 +821,7 @@
     "budget": 7323,
     "method": "milp_robust_mean",
     "status": "optimal",
-    "time_s": 0.03015315400000418,
+    "time_s": 0.02965706199999829,
     "mip_gap": 0.0,
     "solver_objective": 7283.059360730593,
     "slots": [
@@ -889,7 +889,7 @@
     "budget": 7323,
     "method": "milp_none_cvar",
     "status": "optimal",
-    "time_s": 0.030503519000006918,
+    "time_s": 0.028859355000001585,
     "mip_gap": 0.0,
     "solver_objective": 3936.283105022831,
     "slots": [
@@ -957,15 +957,15 @@
     "budget": 7323,
     "method": "milp_none_worst",
     "status": "optimal",
-    "time_s": 0.030838823000010507,
+    "time_s": 0.03278450899999541,
     "mip_gap": 0.0,
     "solver_objective": 6418.0,
     "slots": [
-      1362,
-      2199,
-      1522,
-      1977,
-      263
+      1446,
+      2240,
+      1544,
+      1845,
+      248
     ],
     "groups": [
       "BRONX",
@@ -976,47 +976,47 @@
     ],
     "threshold": 0.3,
     "train": {
-      "mean_served": 7275.365296803653,
-      "mean_unserved": 1879.150684931507,
-      "utilization": 0.993495192790339,
-      "overall_coverage": 0.7947296516079346,
-      "worst_group_coverage": 0.7386978960497719,
-      "group_coverage_gap": 0.12752222988930084,
-      "mean_scenario_min_coverage": 0.7110278900525719,
-      "min_scenario_coverage": 0.35598536330371144,
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.07946248360008223,
+      "mean_scenario_min_coverage": 0.7135376096849861,
+      "min_scenario_coverage": 0.3779404077365395,
       "violation_rate": 0.0,
       "cvar_unserved": 3936.2831050228315,
       "group_coverage": [
-        0.7386978960497719,
-        0.7800865308905538,
-        0.7891294376008613,
-        0.8662201259390727,
-        0.7754740799692637
+        0.7815984644225527,
+        0.7934882663787716,
+        0.7995893057889345,
+        0.8149793748429813,
+        0.7355168912428991
       ]
     },
     "test": {
-      "mean_served": 7255.310810810811,
-      "mean_unserved": 2726.2162162162163,
-      "utilization": 0.9907566312728132,
-      "overall_coverage": 0.7268738331485325,
-      "worst_group_coverage": 0.5455372124492558,
-      "group_coverage_gap": 0.3457448134560057,
-      "mean_scenario_min_coverage": 0.587448994792793,
-      "min_scenario_coverage": 0.20073691967575535,
+      "mean_served": 7273.810810810811,
+      "mean_unserved": 2707.7162162162163,
+      "utilization": 0.9932829183136435,
+      "overall_coverage": 0.7287272569733548,
+      "worst_group_coverage": 0.5791826792963464,
+      "group_coverage_gap": 0.2603011948639594,
+      "mean_scenario_min_coverage": 0.6015608146923564,
+      "min_scenario_coverage": 0.2131171702284451,
       "violation_rate": 0.08108108108108109,
       "cvar_unserved": 5987.216216216217,
       "group_coverage": [
-        0.5455372124492558,
-        0.7454667840792258,
-        0.7338683132990139,
-        0.8912820259052615,
-        0.8049290961899881
+        0.5791826792963464,
+        0.7588877772603838,
+        0.7440061617052651,
+        0.8394838741603058,
+        0.7654621561592346
       ]
     },
     "paired_mean_served_vs_proportional_ci": [
-      -18.594594594594593,
-      -29.480405405405403,
-      -9.351013513513513
+      -0.0945945945945946,
+      -2.1625,
+      1.7972972972972974
     ]
   },
   {
@@ -1025,7 +1025,7 @@
     "budget": 9154,
     "method": "equal",
     "status": "feasible",
-    "time_s": 3.505200001541198e-05,
+    "time_s": 2.7751000004627713e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -1093,7 +1093,7 @@
     "budget": 9154,
     "method": "proportional",
     "status": "feasible",
-    "time_s": 2.3154000018621446e-05,
+    "time_s": 2.0920999993734313e-05,
     "mip_gap": null,
     "solver_objective": null,
     "slots": [
@@ -1161,7 +1161,7 @@
     "budget": 9154,
     "method": "greedy_none",
     "status": "optimal",
-    "time_s": 0.019976133000000118,
+    "time_s": 0.020599005000001114,
     "mip_gap": 0.0,
     "solver_objective": 8623.561643835616,
     "slots": [
@@ -1229,7 +1229,7 @@
     "budget": 9154,
     "method": "greedy_expected",
     "status": "optimal",
-    "time_s": 0.014231687999995302,
+    "time_s": 0.014246649000000389,
     "mip_gap": 0.0,
     "solver_objective": 8623.561643835616,
     "slots": [
@@ -1297,7 +1297,7 @@
     "budget": 9154,
     "method": "greedy_robust",
     "status": "optimal",
-    "time_s": 0.009309622999978728,
+    "time_s": 0.009329459999996459,
     "mip_gap": 0.0,
     "solver_objective": 8623.561643835616,
     "slots": [
