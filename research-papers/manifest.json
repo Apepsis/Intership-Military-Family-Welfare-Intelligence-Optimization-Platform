@@ -1,0 +1,37 @@
+[
+  {
+    "file": "01-price-of-fairness.pdf",
+    "url": "https://dspace.mit.edu/bitstreams/969d8125-ed45-499a-8b64-e5ff63aee4e3/download",
+    "source": "https://dspace.mit.edu/entities/publication/a27afc4e-24ea-48f1-9d47-27e02fe88100",
+    "license": "CC BY-NC-SA 3.0 (MIT author manuscript)",
+    "citation": "Bertsimas, D., Farias, V. F., & Trichakis, N. (2011). The price of fairness. Operations Research, 59(1), 17–31. https://doi.org/10.1287/opre.1100.0865"
+  },
+  {
+    "file": "08-decision-focused-learning.pdf",
+    "url": "https://arxiv.org/pdf/2307.13565v4",
+    "source": "https://arxiv.org/abs/2307.13565v4",
+    "license": "CC BY 4.0",
+    "citation": "Mandi, J., Kotary, J., Berden, S., Mulamba, M., Bucarey, V., Guns, T., & Fioretto, F. (2024). Decision-focused learning: Foundations, state of the art, benchmark and future opportunities [Preprint v4]. arXiv. https://arxiv.org/abs/2307.13565v4"
+  },
+  {
+    "file": "10-simpy-discrete-event-simulation.pdf",
+    "url": "https://arxiv.org/pdf/2405.01562v1",
+    "source": "https://arxiv.org/abs/2405.01562",
+    "license": "CC BY 4.0",
+    "citation": "Zinoviev, D. (2024). Discrete event simulation: It's easy with SimPy! [Preprint]. arXiv. https://arxiv.org/abs/2405.01562"
+  },
+  {
+    "file": "11-cp-sat-lp-solver.pdf",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol280-cp2023/LIPIcs.CP.2023.3/LIPIcs.CP.2023.3.pdf",
+    "source": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2023.3",
+    "license": "CC BY 4.0",
+    "citation": "Perron, L., Didier, F., & Gay, S. (2023). The CP-SAT-LP solver (invited talk). In 29th International Conference on Principles and Practice of Constraint Programming (pp. 3:1–3:2). Schloss Dagstuhl. https://doi.org/10.4230/LIPIcs.CP.2023.3"
+  },
+  {
+    "file": "14-pyepo.pdf",
+    "url": "https://arxiv.org/pdf/2206.14234v3",
+    "source": "https://arxiv.org/abs/2206.14234v3",
+    "license": "CC BY 4.0",
+    "citation": "Tang, B., & Khalil, E. B. (2022). PyEPO: A PyTorch-based end-to-end predict-then-optimize library for linear and integer programming [Preprint; revised 2026]. arXiv. https://arxiv.org/abs/2206.14234"
+  }
+]
