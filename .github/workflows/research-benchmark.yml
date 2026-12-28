@@ -1,0 +1,47 @@
+name: Run research benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-benchmark.yml'
+permissions:
+  contents: write
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Run synthetic benchmark
+        run: python -m welfare.benchmark --seeds 5 --out results/synthetic
+      - name: Acquire aggregate public data
+        id: acquire
+        continue-on-error: true
+        run: python -m welfare.acquire --source all
+      - name: Run real-data benchmarks if available
+        run: |
+          set -e
+          for source in madrid nyc; do
+            file="data/processed/${source}_2024_daily.csv"
+            if test -f "$file"; then
+              python -m welfare.benchmark --panel "$file" --out "results/$source"
+            fi
+          done
+      - name: Commit data provenance and measured outcomes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/processed/ results/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Record benchmark results and public aggregate demand snapshots'
+            git push
+          fi
+      - name: Report unavailable public sources
+        if: steps.acquire.outcome == 'failure'
+        run: exit 1

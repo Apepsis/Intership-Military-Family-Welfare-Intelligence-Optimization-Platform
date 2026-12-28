@@ -10,4 +10,13 @@ Research-oriented prototype for the analysis, simulation, and optimization of ad
 
 This repository is scoped to administrative welfare services, not clinical triage or military operations. The proposed research is experimental, using synthetic or properly authorized de-identified data. No claims of deployed functionality, institutional validation, or completed research are made at this stage.
 
-The first implementation should be reproducible from Python scripts and notebooks; a web interface is not required.
+## Implemented experimental core
+
+- [Implementation and reproducibility](docs/implementation.md)
+- [Public datasets and acquisition](data/README.md)
+- [Research benchmark results](results/)
+- [Focused literature track](research-papers/robust-equitable-allocation.md)
+
+Run `python -m pip install -r requirements.txt`, then `python -m unittest discover -s tests -v` and `python -m welfare.benchmark --quick --seeds 2`. Use `python -m welfare.acquire --source all` for public aggregate panels. No web interface required.
+
+Results are experimental; read acquisition provenance and solver statuses before interpreting them.
