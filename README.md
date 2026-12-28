@@ -15,6 +15,7 @@ This repository is scoped to administrative welfare services, not clinical triag
 - [Implementation and reproducibility](docs/implementation.md)
 - [Public datasets and acquisition](data/README.md)
 - [Research benchmark results](results/)
+- [Experimental findings and limitations](docs/findings.md)
 - [Sequential allocation and dynamic policies](docs/online-allocation.md)
 - [Focused literature track](research-papers/robust-equitable-allocation.md)
 
