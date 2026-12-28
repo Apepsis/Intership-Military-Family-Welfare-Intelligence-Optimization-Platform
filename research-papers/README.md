@@ -1,5 +1,7 @@
 # Research papers
 
+**Focused research track:** [Robust and equitable capacity allocation under uncertain demand](robust-equitable-allocation.md) — expanded literature, mathematical model, reproducible benchmark, and eight-week scope.
+
 Reading order for a beginner: 10 → 09 → 01 → 15 → 02 → 05 → 06 → 11 → 07 → 08 → 14. Papers 12–13 are optional if a predictive component is justified by data.
 
 PDFs are only mirrored where redistribution terms have been verified; all papers have source links, and access to some publisher versions may require a subscription. Original files are unmodified. The MIT manuscript is for noncommercial use; retain its CC BY-NC-SA 3.0 terms. CC BY 4.0 papers retain attribution as listed below.
