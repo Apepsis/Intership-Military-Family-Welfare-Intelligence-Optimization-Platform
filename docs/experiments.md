@@ -1,5 +1,8 @@
 # Experiments and eight-week roadmap
 
+> **Superseded**: this is an early planning note, kept as a historical record. For the current, as-built system see [`SYSTEM_ARCHITECTURE.md`](../SYSTEM_ARCHITECTURE.md), [`MATHEMATICAL_FORMULATION.md`](../MATHEMATICAL_FORMULATION.md), [`EXPERIMENTAL_METHODOLOGY.md`](../EXPERIMENTAL_METHODOLOGY.md) and [`BENCHMARK_RESULTS.md`](../BENCHMARK_RESULTS.md) in the repository root.
+
+
 ## Research objective
 Compare transparent policies for welfare-service allocation under limited capacity and uncertain request demand. Document assumptions and avoid claiming results prior to implementation.
 

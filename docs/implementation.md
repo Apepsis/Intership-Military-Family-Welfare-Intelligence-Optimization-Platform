@@ -1,5 +1,8 @@
 # Implemented research benchmark
 
+> **Superseded**: this is an early planning note, kept as a historical record. For the current, as-built system see [`SYSTEM_ARCHITECTURE.md`](../SYSTEM_ARCHITECTURE.md), [`MATHEMATICAL_FORMULATION.md`](../MATHEMATICAL_FORMULATION.md), [`EXPERIMENTAL_METHODOLOGY.md`](../EXPERIMENTAL_METHODOLOGY.md) and [`BENCHMARK_RESULTS.md`](../BENCHMARK_RESULTS.md) in the repository root.
+
+
 The implemented first-stage question is deliberately narrow: reserve integer slots among service areas before observing demand. This is not a clinical, personnel or actual benefits decision system.
 
 ## Methods
