@@ -1,0 +1,7 @@
+{
+  "inei_poverty": {
+    "status": "ok",
+    "rows": 260,
+    "out_path": "data/processed/inei_poverty_incidence_by_department_2015_2024.csv"
+  }
+}

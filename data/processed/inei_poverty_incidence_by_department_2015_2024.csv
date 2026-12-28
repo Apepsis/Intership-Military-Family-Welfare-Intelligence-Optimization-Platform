@@ -1,0 +1,261 @@
+department,year,monetary_poverty_incidence_pct
+Amazonas,2015,42.2866
+Amazonas,2016,39.7099
+Amazonas,2017,34.88
+Amazonas,2018,33.5127
+Amazonas,2019,30.4892
+Amazonas,2020,36.1181
+Amazonas,2021,30.0989
+Amazonas,2022,28.0043
+Amazonas,2023,25.7685
+Amazonas,2024,25.7497
+Áncash,2015,24.0453
+Áncash,2016,21.6785
+Áncash,2017,22.3551
+Áncash,2018,20.3145
+Áncash,2019,17.5428
+Áncash,2020,29.8284
+Áncash,2021,21.8616
+Áncash,2022,21.466
+Áncash,2023,24.963
+Áncash,2024,22.775
+Apurímac,2015,38.6646
+Apurímac,2016,38.1628
+Apurímac,2017,35.9017
+Apurímac,2018,31.7682
+Apurímac,2019,29.084
+Apurímac,2020,35.4664
+Apurímac,2021,28.2983
+Apurímac,2022,24.6582
+Apurímac,2023,25.8067
+Apurímac,2024,23.9587
+Arequipa,2015,8.2366
+Arequipa,2016,8.3073
+Arequipa,2017,8.0609
+Arequipa,2018,8.5793
+Arequipa,2019,6.0096
+Arequipa,2020,18.5648
+Arequipa,2021,12.0423
+Arequipa,2022,13.6892
+Arequipa,2023,13.8674
+Arequipa,2024,15.7842
+Ayacucho,2015,40.7247
+Ayacucho,2016,37.4604
+Ayacucho,2017,35.6075
+Ayacucho,2018,37.4644
+Ayacucho,2019,39.3561
+Ayacucho,2020,46.3677
+Ayacucho,2021,36.0183
+Ayacucho,2022,40.4888
+Ayacucho,2023,39.3991
+Ayacucho,2024,32.7634
+Cajamarca,2015,50.849
+Cajamarca,2016,48.2341
+Cajamarca,2017,47.5336
+Cajamarca,2018,41.8834
+Cajamarca,2019,37.9597
+Cajamarca,2020,42.5331
+Cajamarca,2021,39.7345
+Cajamarca,2022,44.2926
+Cajamarca,2023,44.4769
+Cajamarca,2024,45.0071
+Cusco,2015,17.5958
+Cusco,2016,20.4344
+Cusco,2017,25.2499
+Cusco,2018,22.9429
+Cusco,2019,23.0006
+Cusco,2020,32.1403
+Cusco,2021,22.005
+Cusco,2022,21.6486
+Cusco,2023,21.7464
+Cusco,2024,18.5415
+Huancavelica,2015,45.1587
+Huancavelica,2016,44.6803
+Huancavelica,2017,38.8827
+Huancavelica,2018,38.7233
+Huancavelica,2019,36.9125
+Huancavelica,2020,47.6674
+Huancavelica,2021,41.205
+Huancavelica,2022,37.3711
+Huancavelica,2023,39.5176
+Huancavelica,2024,33.403
+Huánuco,2015,35.6023
+Huánuco,2016,32.654
+Huánuco,2017,34.2954
+Huánuco,2018,29.8611
+Huánuco,2019,29.368
+Huánuco,2020,42.5629
+Huánuco,2021,35.4894
+Huánuco,2022,42.1925
+Huánuco,2023,39.1885
+Huánuco,2024,38.9621
+Ica,2015,4.9603
+Ica,2016,3.0266
+Ica,2017,3.2778
+Ica,2018,3.0718
+Ica,2019,2.5792
+Ica,2020,8.5106
+Ica,2021,6.5728
+Ica,2022,5.0827
+Ica,2023,6.9097
+Ica,2024,6.0144
+Junín,2015,19.0985
+Junín,2016,17.4896
+Junín,2017,21.207
+Junín,2018,21.4762
+Junín,2019,20.6607
+Junín,2020,31.4005
+Junín,2021,26.3631
+Junín,2022,21.4983
+Junín,2023,24.2808
+Junín,2024,18.4997
+La Libertad,2015,25.8603
+La Libertad,2016,24.4679
+La Libertad,2017,23.4839
+La Libertad,2018,20.8307
+La Libertad,2019,24.7299
+La Libertad,2020,31.9298
+La Libertad,2021,26.763
+La Libertad,2022,28.4142
+La Libertad,2023,31.6066
+La Libertad,2024,30.1905
+Lambayeque,2015,20.7616
+Lambayeque,2016,14.8117
+Lambayeque,2017,18.4883
+Lambayeque,2018,11.9945
+Lambayeque,2019,10.2197
+Lambayeque,2020,15.7696
+Lambayeque,2021,13.9602
+Lambayeque,2022,14.1354
+Lambayeque,2023,17.8695
+Lambayeque,2024,14.0409
+Lima Metropolitana,2015,10.8856
+Lima Metropolitana,2016,11.0387
+Lima Metropolitana,2017,12.9911
+Lima Metropolitana,2018,12.7989
+Lima Metropolitana,2019,14.1833
+Lima Metropolitana,2020,26.6261
+Lima Metropolitana,2021,24.4406
+Lima Metropolitana,2022,26.8708
+Lima Metropolitana,2023,28.0885
+Lima Metropolitana,2024,27.5845
+Prov. Const. del Callao,2015,11.5418
+Prov. Const. del Callao,2016,10.6395
+Prov. Const. del Callao,2017,15.9914
+Prov. Const. del Callao,2018,16.0354
+Prov. Const. del Callao,2019,14.3442
+Prov. Const. del Callao,2020,35.0195
+Prov. Const. del Callao,2021,28.5251
+Prov. Const. del Callao,2022,30.8188
+Prov. Const. del Callao,2023,34.15
+Prov. Const. del Callao,2024,33.8603
+Lima,2015,17.4959
+Lima,2016,11.579
+Lima,2017,14.9376
+Lima,2018,14.1919
+Lima,2019,14.4772
+Lima,2020,26.4673
+Lima,2021,26.4287
+Lima,2022,22.8904
+Lima,2023,26.1381
+Lima,2024,21.7152
+Loreto,2015,34.9698
+Loreto,2016,34.1647
+Loreto,2017,35.3193
+Loreto,2018,32.717
+Loreto,2019,32.162
+Loreto,2020,33.1006
+Loreto,2021,34.6063
+Loreto,2022,39.7911
+Loreto,2023,43.4558
+Loreto,2024,42.973
+Madre de Dios,2015,7.1458
+Madre de Dios,2016,7.5159
+Madre de Dios,2017,4.5685
+Madre de Dios,2018,3.2171
+Madre de Dios,2019,9.1505
+Madre de Dios,2020,11.2872
+Madre de Dios,2021,7.7079
+Madre de Dios,2022,13.6466
+Madre de Dios,2023,16.5843
+Madre de Dios,2024,11.1469
+Moquegua,2015,7.7646
+Moquegua,2016,9.6464
+Moquegua,2017,9.2008
+Moquegua,2018,8.6898
+Moquegua,2019,9.2326
+Moquegua,2020,18.2161
+Moquegua,2021,10.1753
+Moquegua,2022,12.838
+Moquegua,2023,13.138
+Moquegua,2024,10.9706
+Pasco,2015,38.5296
+Pasco,2016,35.8353
+Pasco,2017,38.5469
+Pasco,2018,34.9924
+Pasco,2019,30.3172
+Pasco,2020,44.8423
+Pasco,2021,42.1163
+Pasco,2022,40.0835
+Pasco,2023,41.7219
+Pasco,2024,38.9728
+Piura,2015,29.4318
+Piura,2016,30.7049
+Piura,2017,28.6544
+Piura,2018,27.5335
+Piura,2019,24.1828
+Piura,2020,34.9785
+Piura,2021,25.3057
+Piura,2022,30.4257
+Piura,2023,33.0605
+Piura,2024,31.8611
+Puno,2015,34.6411
+Puno,2016,34.8459
+Puno,2017,32.7233
+Puno,2018,36.9881
+Puno,2019,34.6726
+Puno,2020,42.5166
+Puno,2021,42.5971
+Puno,2022,40.9944
+Puno,2023,41.6258
+Puno,2024,39.9391
+San Martín,2015,27.5512
+San Martín,2016,23.5284
+San Martín,2017,26.0964
+San Martín,2018,24.8918
+San Martín,2019,25.3774
+San Martín,2020,26.0047
+San Martín,2021,20.3131
+San Martín,2022,25.291
+San Martín,2023,22.6127
+San Martín,2024,22.0216
+Tacna,2015,15.1324
+Tacna,2016,14.5541
+Tacna,2017,13.9201
+Tacna,2018,13.5765
+Tacna,2019,13.2771
+Tacna,2020,23.2462
+Tacna,2021,21.7655
+Tacna,2022,23.4635
+Tacna,2023,26.7126
+Tacna,2024,23.9879
+Tumbes,2015,12.9757
+Tumbes,2016,11.8817
+Tumbes,2017,11.8273
+Tumbes,2018,10.9037
+Tumbes,2019,13.6887
+Tumbes,2020,32.573
+Tumbes,2021,19.3335
+Tumbes,2022,24.8139
+Tumbes,2023,29.0121
+Tumbes,2024,26.9015
+Ucayali,2015,11.4419
+Ucayali,2016,12.6792
+Ucayali,2017,13.8863
+Ucayali,2018,10.6341
+Ucayali,2019,12.3232
+Ucayali,2020,21.1814
+Ucayali,2021,17.0228
+Ucayali,2022,22.4722
+Ucayali,2023,26.8514
+Ucayali,2024,27.0699
