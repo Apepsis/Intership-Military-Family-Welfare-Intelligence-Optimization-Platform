@@ -1,0 +1,13 @@
+# Stress-test the MILP solver on extreme (budget, demand) edge cases derived
+# from the NYC international benchmark panel's actual scale.
+name: stress_battery_nyc
+seed: 1
+dataset:
+  source: nyc
+experiment:
+  type: stress
+  budget_fraction: 0.7
+  params:
+    extra_kwargs:
+      objective: mean
+output: results/experiments/stress_battery_nyc.json

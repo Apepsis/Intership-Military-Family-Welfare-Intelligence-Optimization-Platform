@@ -1,0 +1,15 @@
+# Same baseline comparison, but on the Peru-context-shaped synthetic demand
+# (real department set + INEI poverty weighting; demand volume itself is
+# synthetic -- see experiments/datasets.py's caveat on the 'peru_db' source).
+name: baseline_comparison_peru_db
+seed: 7
+dataset:
+  source: peru_db
+  params:
+    program_id: 1
+experiment:
+  type: baseline_comparison
+  budget_fraction: 0.7
+  params:
+    tau: 0.5
+output: results/experiments/baseline_comparison_peru_db.json

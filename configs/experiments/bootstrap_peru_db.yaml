@@ -1,0 +1,15 @@
+# Compare i.i.d. vs block bootstrap CIs on one department's daily (temporally
+# ordered, autocorrelated) demand series from the Peru-context-shaped data.
+name: bootstrap_peru_db
+seed: 5
+dataset:
+  source: peru_db
+  params:
+    program_id: 2
+experiment:
+  type: bootstrap
+  budget_fraction: 0.7
+  params:
+    group: 0
+    n_boot: 2000
+output: results/experiments/bootstrap_peru_db.json

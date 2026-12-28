@@ -1,0 +1,11 @@
+# Price-of-fairness sensitivity sweep on the Madrid international benchmark panel.
+name: sensitivity_tau_madrid
+seed: 1
+dataset:
+  source: madrid
+experiment:
+  type: sensitivity
+  budget_fraction: 0.7
+  params:
+    epsilons: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+output: results/experiments/sensitivity_tau_madrid.json

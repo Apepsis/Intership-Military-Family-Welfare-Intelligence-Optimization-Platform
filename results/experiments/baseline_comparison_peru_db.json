@@ -1,0 +1,82 @@
+{
+  "name": "baseline_comparison_peru_db",
+  "seed": 7,
+  "dataset": {
+    "source": "peru_db",
+    "params": {
+      "program_id": 1
+    }
+  },
+  "experiment_type": "baseline_comparison",
+  "budget": 12,
+  "dataset_shape": [
+    365,
+    26
+  ],
+  "result": [
+    {
+      "name": "equal",
+      "status": "feasible",
+      "utilization": 1.0,
+      "mean_objective": 5.586301369863014,
+      "worst_group_ratio": 0.0,
+      "disparity": 0.9047619047619047,
+      "price_of_fairness": 0.2308562806488117
+    },
+    {
+      "name": "proportional",
+      "status": "feasible",
+      "utilization": 1.0,
+      "mean_objective": 7.260273972602739,
+      "worst_group_ratio": 0.0,
+      "disparity": 0.7392996108949416,
+      "price_of_fairness": 0.0003772161448509781
+    },
+    {
+      "name": "expected_coverage",
+      "status": "infeasible",
+      "utilization": null,
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "disparity": null,
+      "price_of_fairness": null
+    },
+    {
+      "name": "robust_coverage",
+      "status": "infeasible",
+      "utilization": null,
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "disparity": null,
+      "price_of_fairness": null
+    },
+    {
+      "name": "leximin_max_min",
+      "status": "optimal",
+      "utilization": 0.0,
+      "mean_objective": 0.0,
+      "worst_group_ratio": 0.0,
+      "disparity": 0.0,
+      "price_of_fairness": 1.0,
+      "leximin_rounds": 1
+    }
+  ],
+  "config": {
+    "name": "baseline_comparison_peru_db",
+    "seed": 7,
+    "dataset": {
+      "source": "peru_db",
+      "params": {
+        "program_id": 1
+      }
+    },
+    "experiment": {
+      "type": "baseline_comparison",
+      "budget_fraction": 0.7,
+      "params": {
+        "tau": 0.5
+      }
+    },
+    "output": "results/experiments/baseline_comparison_peru_db.json"
+  }
+}

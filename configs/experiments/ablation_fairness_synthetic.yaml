@@ -1,0 +1,25 @@
+# Ablation: what does removing the expected-coverage fairness constraint cost
+# in mean service, on synthetic demand?
+name: ablation_fairness_synthetic
+seed: 3
+dataset:
+  source: synthetic
+  params:
+    n: 100
+    regime: shift
+    groups: 4
+experiment:
+  type: ablation
+  budget_fraction: 0.7
+  params:
+    baseline:
+      tau: 0.5
+      mode: expected
+      objective: mean
+    variants:
+      no_fairness_constraint:
+        tau: 0.0
+        mode: none
+      robust_instead_of_expected:
+        mode: robust
+output: results/experiments/ablation_fairness_synthetic.json
