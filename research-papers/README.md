@@ -2,7 +2,7 @@
 
 **Focused research track:** [Robust and equitable capacity allocation under uncertain demand](robust-equitable-allocation.md) — expanded literature, mathematical model, reproducible benchmark, and eight-week scope.
 
-Reading order for a beginner: 10 → 09 → 01 → 15 → 02 → 05 → 06 → 11 → 07 → 08 → 14. Papers 12–13 are optional if a predictive component is justified by data.
+Reading order for a beginner: 10 → 20 → 09 → 21 → 01 → 15 → 02 → 05 → 06 → 18 → 16 → 17 → 11 → 19 → 07 → 08 → 14 → 22. Papers 12–13 are optional if a predictive component is justified by data.
 
 PDFs are only mirrored where redistribution terms have been verified; all papers have source links, and access to some publisher versions may require a subscription. Original files are unmodified. The MIT manuscript is for noncommercial use; retain its CC BY-NC-SA 3.0 terms. CC BY 4.0 papers retain attribution as listed below.
 
@@ -83,9 +83,44 @@ Survey: equity measures and model formulations. [Source](https://doi.org/10.1016
 
 Karsu, Ö., & Morton, A. (2015). Inequity averse optimization in operational research. European Journal of Operational Research, 245(2), 343–359. https://doi.org/10.1016/j.ejor.2015.02.035
 
+### 16. Data-Driven Distributionally Robust Optimization Using the Wasserstein Metric
+DRO; Kantorovich duality; tractable reformulations. [Source](https://doi.org/10.1007/s10107-017-1172-1) · Link only; redistribution permission not verified.
+
+Mohajerin Esfahani, P., & Kuhn, D. (2018). Data-driven distributionally robust optimization using the Wasserstein metric: Performance guarantees and tractable reformulations. Mathematical Programming, 171(1–2), 115–166. https://doi.org/10.1007/s10107-017-1172-1
+
+### 17. Distributionally Robust Stochastic Optimization with Wasserstein Distance
+DRO; duality for general (not just linear) loss functions. [Source](https://doi.org/10.1287/moor.2022.1275) · [Original PDF (preprint)](https://arxiv.org/abs/1604.02199) · Link only; redistribution permission not verified.
+
+Gao, R., & Kleywegt, A. (2023). Distributionally robust stochastic optimization with Wasserstein distance. Mathematics of Operations Research, 48(2), 603–655. https://doi.org/10.1287/moor.2022.1275
+
+### 18. The Sample Average Approximation Method for Stochastic Discrete Optimization
+SAA; Monte Carlo sampling for stochastic integer programs. [Source](https://doi.org/10.1137/S1052623499363220) · Link only; redistribution permission not verified.
+
+Kleywegt, A. J., Shapiro, A., & Homem-de-Mello, T. (2002). The sample average approximation method for stochastic discrete optimization. SIAM Journal on Optimization, 12(2), 479–502. https://doi.org/10.1137/S1052623499363220
+
+### 19. Improving Online Algorithms via ML Predictions
+Learning-augmented algorithms; robustness-consistency trade-off. [Source](https://papers.nips.cc/paper/8174-improving-online-algorithms-via-ml-predictions) · Link only; redistribution permission not verified.
+
+Purohit, M., Svitkina, Z., & Kumar, R. (2018). Improving online algorithms via ML predictions. Advances in Neural Information Processing Systems, 31, 9684–9693. https://papers.nips.cc/paper/8174-improving-online-algorithms-via-ml-predictions
+
+### 20. Heavy-Traffic Limits for Queues with Many Exponential Servers
+Foundational many-server (M/M/c-type) queueing asymptotics. [Source](https://doi.org/10.1287/opre.29.3.567) · Link only; redistribution permission not verified.
+
+Halfin, S., & Whitt, W. (1981). Heavy-traffic limits for queues with many exponential servers. Operations Research, 29(3), 567–588. https://doi.org/10.1287/opre.29.3.567
+
+### 21. Improving Refugee Integration Through Data-Driven Algorithmic Assignment
+Public-service capacity assignment under uncertainty; real deployed system. [Source](https://doi.org/10.1126/science.aao4408) · [Original PDF (accepted manuscript)](https://eprints.lse.ac.uk/107039/) · Link only; redistribution permission not verified.
+
+Bansak, K., Ferwerda, J., Hainmueller, J., Dillon, A., Hangartner, D., Lawrence, D., & Weinstein, J. (2018). Improving refugee integration through data-driven algorithmic assignment. Science, 359(6373), 325–329. https://doi.org/10.1126/science.aao4408
+
+### 22. Automatic Time Series Forecasting: The forecast Package for R
+Model-selection methodology behind ETS/(S)ARIMA baselines. [Source](https://doi.org/10.18637/jss.v027.i03) · [Original PDF](https://cran.r-project.org/web/packages/forecast/vignettes/JSS2008.pdf) · Journal of Statistical Software is open access; redistribution of the publisher PDF not independently verified here, so link only.
+
+Hyndman, R. J., & Khandakar, Y. (2008). Automatic time series forecasting: The forecast package for R. Journal of Statistical Software, 27(3), 1–22. https://doi.org/10.18637/jss.v027.i03
+
 ## Verified archive status
 
-Four PDFs are in [pdfs/](pdfs/), with [SHA-256 receipts](pdfs/receipts.json). The MIT manuscript returned HTTP 405 and is not in the archive; the original landing page remains available. The ten entries without verified redistribution permission are source-link only.
+Four PDFs are in [pdfs/](pdfs/), with [SHA-256 receipts](pdfs/receipts.json). The MIT manuscript returned HTTP 405 and is not in the archive; the original landing page remains available. The seventeen entries without verified redistribution permission are source-link only.
 
 ## Additional implementation reading
 

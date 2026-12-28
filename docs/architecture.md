@@ -1,5 +1,8 @@
 # Computational architecture — research specification
 
+> **Superseded**: this is an early planning note, kept as a historical record. For the current, as-built system see [`SYSTEM_ARCHITECTURE.md`](../SYSTEM_ARCHITECTURE.md), [`MATHEMATICAL_FORMULATION.md`](../MATHEMATICAL_FORMULATION.md), [`EXPERIMENTAL_METHODOLOGY.md`](../EXPERIMENTAL_METHODOLOGY.md) and [`BENCHMARK_RESULTS.md`](../BENCHMARK_RESULTS.md) in the repository root.
+
+
 ## Scope and research question
 
 How do transparent allocation algorithms balance efficiency, fairness and robustness when welfare-service capacity and demand are uncertain? Administrative welfare requests only; no clinical or operational military decision-making. This is a proposal, not implemented or validated software.

@@ -1,0 +1,210 @@
+{
+  "name": "sensitivity_tau_madrid",
+  "seed": 1,
+  "dataset": {
+    "source": "madrid"
+  },
+  "experiment_type": "sensitivity",
+  "budget": 182,
+  "dataset_shape": [
+    366,
+    21
+  ],
+  "result": [
+    {
+      "epsilon": 0.0,
+      "status": "optimal",
+      "mean_objective": 116.01366120218579,
+      "worst_group_ratio": 0.11214442013129103,
+      "slots": [
+        1,
+        8,
+        1,
+        5,
+        6,
+        1,
+        5,
+        1,
+        15,
+        18,
+        7,
+        15,
+        14,
+        5,
+        8,
+        13,
+        38,
+        9,
+        5,
+        5,
+        2
+      ],
+      "price_of_fairness_to_next": 0.0
+    },
+    {
+      "epsilon": 0.1,
+      "status": "optimal",
+      "mean_objective": 116.01366120218579,
+      "worst_group_ratio": 0.11214442013129103,
+      "slots": [
+        2,
+        8,
+        1,
+        5,
+        6,
+        1,
+        4,
+        1,
+        15,
+        18,
+        7,
+        14,
+        14,
+        5,
+        8,
+        13,
+        38,
+        9,
+        5,
+        5,
+        3
+      ],
+      "price_of_fairness_to_next": 1.1748633879780357
+    },
+    {
+      "epsilon": 0.2,
+      "status": "optimal",
+      "mean_objective": 115.89617486338798,
+      "worst_group_ratio": 0.20514223194748357,
+      "slots": [
+        2,
+        8,
+        2,
+        5,
+        6,
+        1,
+        5,
+        2,
+        15,
+        17,
+        7,
+        14,
+        14,
+        5,
+        8,
+        13,
+        37,
+        9,
+        5,
+        5,
+        2
+      ],
+      "price_of_fairness_to_next": 5.765027322404422
+    },
+    {
+      "epsilon": 0.3,
+      "status": "optimal",
+      "mean_objective": 115.31967213114754,
+      "worst_group_ratio": 0.30242214532871975,
+      "slots": [
+        2,
+        8,
+        4,
+        5,
+        6,
+        2,
+        4,
+        3,
+        15,
+        17,
+        7,
+        14,
+        13,
+        4,
+        7,
+        13,
+        37,
+        8,
+        5,
+        5,
+        3
+      ],
+      "price_of_fairness_to_next": 13.934426229508142
+    },
+    {
+      "epsilon": 0.4,
+      "status": "optimal",
+      "mean_objective": 113.92622950819673,
+      "worst_group_ratio": 0.4043327871836883,
+      "slots": [
+        3,
+        10,
+        5,
+        6,
+        7,
+        3,
+        6,
+        3,
+        13,
+        14,
+        10,
+        12,
+        11,
+        6,
+        7,
+        12,
+        28,
+        10,
+        6,
+        6,
+        4
+      ],
+      "price_of_fairness_to_next": null
+    },
+    {
+      "epsilon": 0.5,
+      "status": "infeasible",
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "slots": null
+    },
+    {
+      "epsilon": 0.6,
+      "status": "infeasible",
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "slots": null
+    },
+    {
+      "epsilon": 0.7,
+      "status": "infeasible",
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "slots": null
+    }
+  ],
+  "config": {
+    "name": "sensitivity_tau_madrid",
+    "seed": 1,
+    "dataset": {
+      "source": "madrid"
+    },
+    "experiment": {
+      "type": "sensitivity",
+      "budget_fraction": 0.7,
+      "params": {
+        "epsilons": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7
+        ]
+      }
+    },
+    "output": "results/experiments/sensitivity_tau_madrid.json"
+  }
+}

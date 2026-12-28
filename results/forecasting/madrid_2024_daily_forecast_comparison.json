@@ -1,0 +1,1555 @@
+{
+  "panel": "data/processed/madrid_2024_daily.csv",
+  "groups": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21"
+  ],
+  "results": {
+    "D01": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.993470942479547,
+        "rmse": 5.038305886313185
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.55,
+        "rmse": 3.888365692048787
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.0258424068714103,
+        "rmse": 3.3093440070346554
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 5.5260354555782785e-11,
+        "rmse": 6.809529650099508e-11
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 5.7021035454047e-11,
+        "rmse": 7.092433734969411e-11
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4602012761152494,
+        "rmse": 0.7025736054941645
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.6223427558648436,
+        "rmse": 1.0422805885777213
+      }
+    ],
+    "D02": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 18.29333825901096,
+        "rmse": 18.397719857640524,
+        "skill_vs_naive": -90.46669129505479
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.7071067811865476,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.7071067811865476,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 14.328571428571431,
+        "rmse": 16.680735558587042,
+        "skill_vs_naive": -70.64285714285715
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 12.093119213351725,
+        "rmse": 14.239336593695715,
+        "skill_vs_naive": -59.46559606675862
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.42789478995429764,
+        "rmse": 0.6907820617723406,
+        "skill_vs_naive": -1.1394739497714879
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4229014626119961,
+        "rmse": 0.6935777568235129,
+        "skill_vs_naive": -1.1145073130599803
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.9427005840468705,
+        "rmse": 1.570680383351135,
+        "skill_vs_naive": -3.713502920234352
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 2.163533403600259,
+        "rmse": 2.7469163664042116,
+        "skill_vs_naive": -9.817667018001295
+      }
+    ],
+    "D03": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.843094828527806,
+        "rmse": 4.910351903834985,
+        "skill_vs_naive": -95.86189657055611
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.921428571428572,
+        "rmse": 6.499372026180212,
+        "skill_vs_naive": -97.42857142857143
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.356807480278856,
+        "rmse": 5.65213019565805,
+        "skill_vs_naive": -86.1361496055771
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.07026402836724774,
+        "rmse": 0.07995586215157793,
+        "skill_vs_naive": -0.40528056734495466
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.07210159048455188,
+        "rmse": 0.08418885003363,
+        "skill_vs_naive": -0.4420318096910374
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.121076672498741,
+        "rmse": 1.4610919191430178,
+        "skill_vs_naive": -21.42153344997482
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.8301964422597873,
+        "rmse": 1.3235859362654443,
+        "skill_vs_naive": -15.603928845195746
+      }
+    ],
+    "D04": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 8.934808104367445,
+        "rmse": 8.962685476236231,
+        "skill_vs_naive": -58.565387362449634
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.15,
+        "rmse": 0.3872983346207417,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.31622776601683794,
+        "skill_vs_naive": 0.33333333333333326
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.857142857142857,
+        "rmse": 8.454077629843988,
+        "skill_vs_naive": -51.38095238095238
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 6.634182694620952,
+        "rmse": 7.19416494244086,
+        "skill_vs_naive": -43.22788463080635
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.11168693024766922,
+        "rmse": 0.31364036089018155,
+        "skill_vs_naive": 0.2554204650155385
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.11204322436453351,
+        "rmse": 0.3136201525116159,
+        "skill_vs_naive": 0.25304517090310985
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.9552889996205451,
+        "rmse": 1.2772805536071454,
+        "skill_vs_naive": -5.368593330803635
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.7147014751464608,
+        "rmse": 1.0805004174051873,
+        "skill_vs_naive": -3.764676500976405
+      }
+    ],
+    "D05": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 9.567180394025407,
+        "rmse": 9.594619517773895,
+        "skill_vs_naive": -46.83590197012703
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.7071067811865476,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.35,
+        "rmse": 0.806225774829855,
+        "skill_vs_naive": -0.7499999999999998
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 10.428571428571429,
+        "rmse": 11.017611134090767,
+        "skill_vs_naive": -51.14285714285714
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 9.220151224844642,
+        "rmse": 9.710321544318495,
+        "skill_vs_naive": -45.10075612422321
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.29937293582616,
+        "rmse": 0.6824179474703093,
+        "skill_vs_naive": -0.4968646791307998
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.29454799348832456,
+        "rmse": 0.6830157080998853,
+        "skill_vs_naive": -0.4727399674416226
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.903021392158269,
+        "rmse": 1.0577454545817235,
+        "skill_vs_naive": -3.5151069607913445
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.9059781660029331,
+        "rmse": 1.2183925570305134,
+        "skill_vs_naive": -3.529890830014665
+      }
+    ],
+    "D06": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.6616007816179597,
+        "rmse": 3.765681276138057,
+        "skill_vs_naive": -35.6160078161796
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.4472135954999579,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.5477225575051661,
+        "skill_vs_naive": -1.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 2.321428571428571,
+        "rmse": 2.585477495077267,
+        "skill_vs_naive": -22.21428571428571
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.8988139519655263,
+        "rmse": 2.154240462760034,
+        "skill_vs_naive": -17.988139519655263
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.3009999595353202,
+        "rmse": 0.490659655443098,
+        "skill_vs_naive": -2.009999595353202
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2795526535522889,
+        "rmse": 0.48550859622618614,
+        "skill_vs_naive": -1.7955265355228889
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.5172595455099567,
+        "rmse": 0.6995864820283125,
+        "skill_vs_naive": -4.172595455099566
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.5690322752059618,
+        "rmse": 0.7283205547234151,
+        "skill_vs_naive": -4.690322752059617
+      }
+    ],
+    "D07": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 8.677072260619713,
+        "rmse": 8.714551659111274,
+        "skill_vs_naive": -20.69268065154928
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4,
+        "rmse": 0.7071067811865476,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.45,
+        "rmse": 0.806225774829855,
+        "skill_vs_naive": -0.125
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.457142857142858,
+        "rmse": 8.015036888656883,
+        "skill_vs_naive": -17.642857142857146
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 6.41814798124738,
+        "rmse": 7.033118846546203,
+        "skill_vs_naive": -15.045369953118449
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.34209119604460564,
+        "rmse": 0.6022695136731833,
+        "skill_vs_naive": 0.14477200988848593
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.34433023750462455,
+        "rmse": 0.6009674929233296,
+        "skill_vs_naive": 0.13917440623843869
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.1062844176537296,
+        "rmse": 1.375486458418785,
+        "skill_vs_naive": -1.7657110441343238
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.1588943354505692,
+        "rmse": 1.4798472928122715,
+        "skill_vs_naive": -1.8972358386264228
+      }
+    ],
+    "D08": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.683952595121937,
+        "rmse": 4.724803837428889,
+        "skill_vs_naive": -30.22635063414625
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.15,
+        "rmse": 0.3872983346207417,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.25,
+        "rmse": 0.5,
+        "skill_vs_naive": -0.6666666666666667
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.557142857142857,
+        "rmse": 3.9315573068623655,
+        "skill_vs_naive": -22.714285714285715
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.052077913341471,
+        "rmse": 3.4205686678373604,
+        "skill_vs_naive": -19.34718608894314
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.21721196007711524,
+        "rmse": 0.3141302940310428,
+        "skill_vs_naive": -0.44807973384743494
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.21547290363325122,
+        "rmse": 0.31557803518883965,
+        "skill_vs_naive": -0.4364860242216748
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4545002480684743,
+        "rmse": 0.5779216537674225,
+        "skill_vs_naive": -2.0300016537898284
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.6115841917686822,
+        "rmse": 0.7086011351925402,
+        "skill_vs_naive": -3.077227945124548
+      }
+    ],
+    "D09": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 22.216903594786263,
+        "rmse": 22.285706897003827,
+        "skill_vs_naive": -147.11269063190844
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.15,
+        "rmse": 0.6708203932499369,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.7071067811865476,
+        "skill_vs_naive": -0.3333333333333335
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 20.4,
+        "rmse": 21.565846013678996,
+        "skill_vs_naive": -135.0
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 17.18958871313476,
+        "rmse": 18.381713530623887,
+        "skill_vs_naive": -113.59725808756508
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.23777602746284893,
+        "rmse": 0.6692672183334615,
+        "skill_vs_naive": -0.5851735164189928
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.23887349535997388,
+        "rmse": 0.6695151196001974,
+        "skill_vs_naive": -0.5924899690664926
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.902284346068529,
+        "rmse": 2.5188419717592194,
+        "skill_vs_naive": -11.68189564045686
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.954468297970703,
+        "rmse": 2.283677731143596,
+        "skill_vs_naive": -12.029788653138022
+      }
+    ],
+    "D10": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 18.036291451980013,
+        "rmse": 18.08583367096404,
+        "skill_vs_naive": -44.09072862995003
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4,
+        "rmse": 0.9486832980505138,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.45,
+        "rmse": 0.9746794344808963,
+        "skill_vs_naive": -0.125
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 21.35,
+        "rmse": 22.09753426082112,
+        "skill_vs_naive": -52.375
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 17.69202311685053,
+        "rmse": 18.34821073238353,
+        "skill_vs_naive": -43.230057792126324
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.6953677466042711,
+        "rmse": 0.8328826838389823,
+        "skill_vs_naive": -0.7384193665106777
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.6704679997965202,
+        "rmse": 0.8267326594969173,
+        "skill_vs_naive": -0.6761699994913004
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.9608514341368228,
+        "rmse": 2.5012022198144725,
+        "skill_vs_naive": -3.902128585342057
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.8962476184642223,
+        "rmse": 3.5758358906866863,
+        "skill_vs_naive": -3.740619046160555
+      }
+    ],
+    "D11": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 14.19795203064283,
+        "rmse": 14.216816017745654,
+        "skill_vs_naive": -140.9795203064283
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.31622776601683794,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.15,
+        "rmse": 0.6708203932499369,
+        "skill_vs_naive": -0.4999999999999998
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 13.321428571428573,
+        "rmse": 14.333740699795696,
+        "skill_vs_naive": -132.21428571428572
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 11.797319911433316,
+        "rmse": 12.785061642599372,
+        "skill_vs_naive": -116.97319911433316
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.052166527058133495,
+        "rmse": 0.06416924423432346,
+        "skill_vs_naive": 0.47833472941866506
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05392932168988719,
+        "rmse": 0.06654563009853216,
+        "skill_vs_naive": 0.4607067831011281
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.3606653423068429,
+        "rmse": 2.0792652188011687,
+        "skill_vs_naive": -12.606653423068428
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.8831420392100544,
+        "rmse": 1.15469402040181,
+        "skill_vs_naive": -7.831420392100544
+      }
+    ],
+    "D12": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 17.86813215618155,
+        "rmse": 17.907684131954476,
+        "skill_vs_naive": -22.824176208242065
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.75,
+        "rmse": 2.1095023109728985,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.4,
+        "rmse": 0.9486832980505138,
+        "skill_vs_naive": 0.4666666666666667
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 19.36428571428571,
+        "rmse": 20.84963171994035,
+        "skill_vs_naive": -24.819047619047613
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 16.918876869661737,
+        "rmse": 18.425435242488295,
+        "skill_vs_naive": -21.558502492882315
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.19067777896293905,
+        "rmse": 0.487689615961875,
+        "skill_vs_naive": 0.7457629613827479
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.19478330072038205,
+        "rmse": 0.4872735673056807,
+        "skill_vs_naive": 0.7402889323728239
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.824309966038387,
+        "rmse": 2.2770387711130873,
+        "skill_vs_naive": -1.4324132880511828
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.4503524490584314,
+        "rmse": 2.2358208201401437,
+        "skill_vs_naive": -0.9338032654112418
+      }
+    ],
+    "D13": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 14.883329340213365,
+        "rmse": 14.904028256472808,
+        "skill_vs_naive": -20.261899057447664
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.7,
+        "rmse": 1.6733200530681511,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.3,
+        "rmse": 0.9486832980505138,
+        "skill_vs_naive": 0.5714285714285714
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 15.485714285714286,
+        "rmse": 15.97440554928606,
+        "skill_vs_naive": -21.122448979591837
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 13.504913877373298,
+        "rmse": 14.07805368988133,
+        "skill_vs_naive": -18.292734110533285
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.3330307811322145,
+        "rmse": 0.6902891003265986,
+        "skill_vs_naive": 0.5242417412396936
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.3412386719310438,
+        "rmse": 0.690923383416581,
+        "skill_vs_naive": 0.5125161829556517
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.2453632053639985,
+        "rmse": 1.5839604767779654,
+        "skill_vs_naive": -0.7790902933771409
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.8737654468311815,
+        "rmse": 1.3269896064656876,
+        "skill_vs_naive": -0.24823635261597365
+      }
+    ],
+    "D14": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 8.894157341391768,
+        "rmse": 8.909305971183487,
+        "skill_vs_naive": -176.88314682783536
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.492857142857142,
+        "rmse": 8.347124642409407,
+        "skill_vs_naive": -148.85714285714283
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 6.428192849351639,
+        "rmse": 7.233119748693298,
+        "skill_vs_naive": -127.56385698703278
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.009784711179722218,
+        "rmse": 0.01392697414498733,
+        "skill_vs_naive": 0.8043057764055557
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.009663967044014343,
+        "rmse": 0.013733741403518322,
+        "skill_vs_naive": 0.8067206591197131
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.8148653535984467,
+        "rmse": 0.9726790809626565,
+        "skill_vs_naive": -15.297307071968934
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.5732173275448813,
+        "rmse": 2.074344983527603,
+        "skill_vs_naive": -30.464346550897623
+      }
+    ],
+    "D15": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 10.543180705236596,
+        "rmse": 10.58340621562774,
+        "skill_vs_naive": -51.71590352618298
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.2,
+        "rmse": 0.5477225575051661,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.75
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 10.785714285714286,
+        "rmse": 12.113830853994275,
+        "skill_vs_naive": -52.92857142857143
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 9.015302012577127,
+        "rmse": 10.340539213882517,
+        "skill_vs_naive": -44.07651006288563
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.11178504040134951,
+        "rmse": 0.22657994192480896,
+        "skill_vs_naive": 0.44107479799325244
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.11321306642767175,
+        "rmse": 0.22733388929652074,
+        "skill_vs_naive": 0.43393466786164125
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.9249148037409304,
+        "rmse": 1.4683399429468786,
+        "skill_vs_naive": -3.624574018704652
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.2338770667010468,
+        "rmse": 1.4667348866908356,
+        "skill_vs_naive": -5.169385333505233
+      }
+    ],
+    "D16": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 19.14504672215623,
+        "rmse": 19.172783382874815,
+        "skill_vs_naive": -190.4504672215623
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.31622776601683794,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.25,
+        "rmse": 0.7416198487095663,
+        "skill_vs_naive": -1.5
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 17.692857142857143,
+        "rmse": 18.84352863527878,
+        "skill_vs_naive": -175.92857142857142
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 15.179692953515584,
+        "rmse": 16.217914183100373,
+        "skill_vs_naive": -150.79692953515584
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.22453706408599378,
+        "rmse": 0.3099365534267375,
+        "skill_vs_naive": -1.2453706408599374
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.21972389647159973,
+        "rmse": 0.31024128986639704,
+        "skill_vs_naive": -1.1972389647159973
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 2.2105632054546343,
+        "rmse": 2.9220414386486255,
+        "skill_vs_naive": -21.10563205454634
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 2.170598730041868,
+        "rmse": 3.06731421021399,
+        "skill_vs_naive": -20.705987300418677
+      }
+    ],
+    "D17": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 39.6347542716115,
+        "rmse": 39.939788229385776,
+        "skill_vs_naive": -8.325824534496823
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.25,
+        "rmse": 6.859300255857007,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.2,
+        "rmse": 5.1478150704935,
+        "skill_vs_naive": 0.24705882352941178
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 40.27857142857143,
+        "rmse": 41.71214524841044,
+        "skill_vs_naive": -8.477310924369748
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 34.72038090954723,
+        "rmse": 36.25164255219692,
+        "skill_vs_naive": -7.169501390481701
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.66886188435666,
+        "rmse": 5.057121559489057,
+        "skill_vs_naive": 0.13673838015137407
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 3.73527784806488,
+        "rmse": 5.023712453529118,
+        "skill_vs_naive": 0.12111109457296942
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.810694707380667,
+        "rmse": 6.60082743046277,
+        "skill_vs_naive": -0.13192816644250982
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 6.940692268374489,
+        "rmse": 11.49275372378479,
+        "skill_vs_naive": -0.6331040631469387
+      }
+    ],
+    "D18": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 15.03963453023799,
+        "rmse": 15.055430705994228,
+        "skill_vs_naive": -41.97038437210855
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.35,
+        "rmse": 1.2041594578792296,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.4472135954999579,
+        "skill_vs_naive": 0.7142857142857142
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 14.085714285714285,
+        "rmse": 15.243600196107726,
+        "skill_vs_naive": -39.244897959183675
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 13.134355863464046,
+        "rmse": 14.203586555602014,
+        "skill_vs_naive": -36.526731038468704
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.140529815364953,
+        "rmse": 0.4446256903576554,
+        "skill_vs_naive": 0.59848624181442
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.14018986893691643,
+        "rmse": 0.4447952826175496,
+        "skill_vs_naive": 0.5994575173230958
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 2.5644022136924316,
+        "rmse": 3.080219655371047,
+        "skill_vs_naive": -6.326863467692662
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.555445908308706,
+        "rmse": 2.065705374056461,
+        "skill_vs_naive": -3.4441311665963035
+      }
+    ],
+    "D19": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 9.496854987894984,
+        "rmse": 9.506108049470098,
+        "skill_vs_naive": -93.96854987894984
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.1,
+        "rmse": 0.31622776601683794,
+        "skill_vs_naive": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.05,
+        "rmse": 0.22360679774997896,
+        "skill_vs_naive": 0.5
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 8.657142857142857,
+        "rmse": 8.951000400137701,
+        "skill_vs_naive": -85.57142857142856
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.288114546573122,
+        "rmse": 7.547165322948769,
+        "skill_vs_naive": -71.88114546573122
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.03796220631353002,
+        "rmse": 0.043844831973688506,
+        "skill_vs_naive": 0.6203779368646998
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.03933893762784628,
+        "rmse": 0.046326281040485584,
+        "skill_vs_naive": 0.6066106237215372
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.3539318661737191,
+        "rmse": 0.4440892841857374,
+        "skill_vs_naive": -2.5393186617371906
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.7762796773637901,
+        "rmse": 0.8979150117914654,
+        "skill_vs_naive": -6.762796773637901
+      }
+    ],
+    "D20": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.051732597786275,
+        "rmse": 7.084422187822166
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 8.67142857142857,
+        "rmse": 9.876378746426099
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 7.075658847071102,
+        "rmse": 8.152299307622112
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.8274056857954155e-11,
+        "rmse": 5.271482276229906e-11
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.674532279870847e-11,
+        "rmse": 5.075492292638916e-11
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.0275180299824433,
+        "rmse": 1.806734070430329
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 1.7906453677535186,
+        "rmse": 3.6704001418863426
+      }
+    ],
+    "D21": [
+      {
+        "method": "historical_mean",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.85860238339564,
+        "rmse": 4.863874659576216
+      },
+      {
+        "method": "naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "seasonal_naive",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.0,
+        "rmse": 0.0
+      },
+      {
+        "method": "moving_average",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.65,
+        "rmse": 5.229722745997153
+      },
+      {
+        "method": "exponential_smoothing",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 4.063190970367481,
+        "rmse": 4.589480931419463
+      },
+      {
+        "method": "poisson_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 5.737999716900494e-11,
+        "rmse": 6.154861005405232e-11
+      },
+      {
+        "method": "negative_binomial_regression",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 5.737713241234372e-11,
+        "rmse": 6.171244589883023e-11
+      },
+      {
+        "method": "sarima",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.5402569157165302,
+        "rmse": 0.939718556083967
+      },
+      {
+        "method": "gradient_boosting",
+        "status": "ok",
+        "n_origins": 20,
+        "mae": 0.6786971005429157,
+        "rmse": 1.0048138920813687
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "stress_battery_nyc",
+  "seed": 1,
+  "dataset": {
+    "source": "nyc"
+  },
+  "experiment_type": "stress",
+  "budget": 6607,
+  "dataset_shape": [
+    366,
+    5
+  ],
+  "result": {
+    "zero_budget": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": -0.0,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "huge_budget": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": 9439.77868852459,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "zero_demand": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": -0.0,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "extreme_skew": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": 6605.7568306010935,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "single_scenario": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": 6607.0,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "tiny_budget": {
+      "raised": false,
+      "error_message": null,
+      "status": "optimal",
+      "objective": 1.0,
+      "expect_error": false,
+      "mismatch": false
+    },
+    "negative_budget_must_be_rejected": {
+      "raised": true,
+      "error_message": "ValueError: Budget must be a nonnegative integer",
+      "status": null,
+      "objective": null,
+      "expect_error": true,
+      "mismatch": false
+    }
+  },
+  "config": {
+    "name": "stress_battery_nyc",
+    "seed": 1,
+    "dataset": {
+      "source": "nyc"
+    },
+    "experiment": {
+      "type": "stress",
+      "budget_fraction": 0.7,
+      "params": {
+        "extra_kwargs": {
+          "objective": "mean"
+        }
+      }
+    },
+    "output": "results/experiments/stress_battery_nyc.json"
+  }
+}

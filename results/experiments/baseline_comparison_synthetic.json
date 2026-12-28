@@ -1,0 +1,86 @@
+{
+  "name": "baseline_comparison_synthetic",
+  "seed": 42,
+  "dataset": {
+    "source": "synthetic",
+    "params": {
+      "n": 120,
+      "regime": "correlated",
+      "groups": 5
+    }
+  },
+  "experiment_type": "baseline_comparison",
+  "budget": 80,
+  "dataset_shape": [
+    120,
+    5
+  ],
+  "result": [
+    {
+      "name": "equal",
+      "status": "feasible",
+      "utilization": 1.0,
+      "mean_objective": 65.29166666666667,
+      "worst_group_ratio": 0.4432217279325685,
+      "disparity": 0.535769868706087,
+      "price_of_fairness": 0.09359093012494202
+    },
+    {
+      "name": "proportional",
+      "status": "feasible",
+      "utilization": 1.0,
+      "mean_objective": 72.0,
+      "worst_group_ratio": 0.6596638655462185,
+      "disparity": 0.009562360088749111,
+      "price_of_fairness": 0.00046274872744100914
+    },
+    {
+      "name": "expected_coverage",
+      "status": "optimal",
+      "utilization": 1.0,
+      "mean_objective": 72.03333333333333,
+      "worst_group_ratio": 0.6239067055393586,
+      "disparity": 0.07021094151946505,
+      "price_of_fairness": 0.0
+    },
+    {
+      "name": "robust_coverage",
+      "status": "infeasible",
+      "utilization": null,
+      "mean_objective": null,
+      "worst_group_ratio": null,
+      "disparity": null,
+      "price_of_fairness": null
+    },
+    {
+      "name": "leximin_max_min",
+      "status": "optimal",
+      "utilization": 1.0,
+      "mean_objective": 72.0,
+      "worst_group_ratio": 0.6596638655462185,
+      "disparity": 0.009562360088749111,
+      "price_of_fairness": 0.00046274872744100914,
+      "leximin_rounds": 5
+    }
+  ],
+  "config": {
+    "name": "baseline_comparison_synthetic",
+    "seed": 42,
+    "dataset": {
+      "source": "synthetic",
+      "params": {
+        "n": 120,
+        "regime": "correlated",
+        "groups": 5
+      }
+    },
+    "experiment": {
+      "type": "baseline_comparison",
+      "budget_fraction": 0.75,
+      "params": {
+        "tau": 0.5
+      }
+    },
+    "output": "results/experiments/baseline_comparison_synthetic.json"
+  }
+}

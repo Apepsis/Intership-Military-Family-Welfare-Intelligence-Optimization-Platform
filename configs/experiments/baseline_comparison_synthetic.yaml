@@ -1,0 +1,15 @@
+# Baseline fairness-strategy comparison on fully synthetic, context-free demand.
+name: baseline_comparison_synthetic
+seed: 42
+dataset:
+  source: synthetic
+  params:
+    n: 120
+    regime: correlated
+    groups: 5
+experiment:
+  type: baseline_comparison
+  budget_fraction: 0.75
+  params:
+    tau: 0.5
+output: results/experiments/baseline_comparison_synthetic.json

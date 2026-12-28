@@ -1,0 +1,20 @@
+{
+  "dataset": "MEF SIAF budget execution, 2024, bounded prefix sample",
+  "resource_id": "a50cf1dc-1655-446d-95a3-de6d5351dc8c",
+  "api_endpoint": "https://api.datosabiertos.mef.gob.pe/DatosAbiertos/v1/datastore_search",
+  "total_rows_in_dataset": 11191489,
+  "rows_scanned": 1280000,
+  "pages_fetched": 40,
+  "scanned_fraction": 0.11437262727059821,
+  "sector_tally_in_scan": {
+    "GOBIERNOS REGIONALES": 1279798,
+    "MANCOMUNIDADES REGIONALES": 202
+  },
+  "aggregation_groups": 3642,
+  "elapsed_seconds": 530.8342452049255,
+  "retrieved_utc": "2026-12-28T05:40:08.432000+00:00",
+  "method": "Sequential offset/limit pagination from offset=0. The API ignores q=, filters= and exact-field-name query parameters (verified empirically: identical first rows returned regardless); no server-side filter is available, so this is a CONTIGUOUS PREFIX sample, not random/stratified, and not the full table. The dump/export endpoint returns 401 without an API key not available in this session.",
+  "license": "MEF open data (datosabiertos.mef.gob.pe); public budget-execution record",
+  "is_synthetic": false,
+  "notes": "Every row scanned so far belongs to SECTOR_NOMBRE='GOBIERNOS REGIONALES' (or 'MANCOMUNIDADES REGIONALES'); no confirmed central-government Defense-sector row was found in this scan. Do NOT treat this as Defense or military-welfare budget data; it is a general regional-government execution benchmark only, named 'budget_allocations' in the data model purely as a structural example."
+}

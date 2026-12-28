@@ -1,0 +1,8 @@
+{
+  "mef_siaf": {
+    "status": "ok",
+    "rows_scanned": 1280000,
+    "groups": 3642,
+    "out_path": "data/processed/mef_siaf_2024_regional_sample.json"
+  }
+}

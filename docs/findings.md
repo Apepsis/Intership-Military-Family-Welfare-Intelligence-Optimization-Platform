@@ -1,5 +1,8 @@
 # Experimental findings
 
+> **Superseded**: this is an early planning note, kept as a historical record. For the current, as-built system see [`SYSTEM_ARCHITECTURE.md`](../SYSTEM_ARCHITECTURE.md), [`MATHEMATICAL_FORMULATION.md`](../MATHEMATICAL_FORMULATION.md), [`EXPERIMENTAL_METHODOLOGY.md`](../EXPERIMENTAL_METHODOLOGY.md) and [`BENCHMARK_RESULTS.md`](../BENCHMARK_RESULTS.md) in the repository root.
+
+
 Reproducible benchmark run: [GitHub Actions](https://github.com/Apepsis/Intership-Military-Family-Welfare-Intelligence-Optimization-Platform/actions/runs/52226691123). 15 automated tests passed. The synthetic experiment includes 90 case/seed/budget combinations and 465 policy runs; 3,780 fairness frontier configurations. Baselines, exact greedy allocation, independent MILP, risk objectives, and sequential policies are compared. Infeasible robust constraints are outcomes, not program errors.
 
 ## Public demand snapshots
