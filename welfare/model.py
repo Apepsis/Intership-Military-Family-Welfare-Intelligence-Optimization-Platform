@@ -105,7 +105,11 @@ def solve(d,budget,tau=0.,mode="none",objective="mean",alpha=.90,time_limit=30.)
     n=base+(1+s if objective=="cvar" else 1 if objective=="worst" else 0)
     c=np.zeros(n)
     if objective=="mean": c[g:base]=-1/s
-    elif objective=="worst": c[base]=-1
+    elif objective=="worst":
+        c[base]=-1
+        # Integer primary objective: any gain of one worst-case served unit dominates
+        # the entire secondary mean-served objective (strictly less than one).
+        c[g:base]=-1/(s*(budget+1))
     else:
         c[base]=1
         c[base+1:]=1/((1-alpha)*s)
@@ -149,4 +153,4 @@ def solve(d,budget,tau=0.,mode="none",objective="mean",alpha=.90,time_limit=30.)
             status="invalid_solution"
     gap=getattr(res,"mip_gap",None)
     return Solution(name,x,status,perf_counter()-t,None if gap is None or not np.isfinite(gap) else float(gap),
-                    None if res.fun is None else float(-res.fun if objective!="cvar" else res.fun))
+                    None if x is None else (float(np.minimum(d,x).sum(axis=1).min()) if objective=="worst" else float(-res.fun if objective!="cvar" else res.fun)))

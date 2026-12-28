@@ -1,0 +1,118 @@
+{
+  "source": "synthetic correlated to shift",
+  "order": "random simulated permutation, shared across policies; not measured arrival order",
+  "forecast": "training group mean",
+  "cases": [
+    {
+      "budget": 75,
+      "policies": {
+        "fcfs": {
+          "mean_served": 74.74,
+          "mean_utilization": 0.9965333333333333,
+          "worst_group_coverage": 0.36835923736444426,
+          "mean_ex_post_min_fill": 0.048271449056600864,
+          "minimum_ex_ante_group_fill": 0.4471379755730519,
+          "mean_gap_to_clairvoyant_served_oracle": 0
+        },
+        "projected_proportional": {
+          "mean_served": 73.2475,
+          "mean_utilization": 0.9766333333333334,
+          "worst_group_coverage": 0.3740359393963121,
+          "mean_ex_post_min_fill": 0.3105759095480268,
+          "minimum_ex_ante_group_fill": 0.4407206115890561,
+          "mean_gap_to_clairvoyant_served_oracle": 1.4925
+        },
+        "guardrail": {
+          "mean_served": 73.2475,
+          "mean_utilization": 0.9766333333333334,
+          "worst_group_coverage": 0.36941627843244723,
+          "mean_ex_post_min_fill": 0.31533162410593074,
+          "minimum_ex_ante_group_fill": 0.43785546748339427,
+          "mean_gap_to_clairvoyant_served_oracle": 1.4925
+        },
+        "static_expected_reservation": {
+          "mean_served": 73.1325,
+          "mean_utilization": 0.9750999999999999,
+          "worst_group_coverage": 0.3130016051364366,
+          "mean_ex_post_min_fill": 0.35751002754089306,
+          "minimum_ex_ante_group_fill": 0.37513577820601973,
+          "mean_gap_to_clairvoyant_served_oracle": 1.6075
+        }
+      }
+    },
+    {
+      "budget": 110,
+      "policies": {
+        "fcfs": {
+          "mean_served": 106.805,
+          "mean_utilization": 0.9709545454545455,
+          "worst_group_coverage": 0.5549762484069053,
+          "mean_ex_post_min_fill": 0.2070277416123976,
+          "minimum_ex_ante_group_fill": 0.6402435631489738,
+          "mean_gap_to_clairvoyant_served_oracle": 0
+        },
+        "projected_proportional": {
+          "mean_served": 105.2,
+          "mean_utilization": 0.9563636363636364,
+          "worst_group_coverage": 0.5358415221391379,
+          "mean_ex_post_min_fill": 0.4634857558425692,
+          "minimum_ex_ante_group_fill": 0.6188127426751852,
+          "mean_gap_to_clairvoyant_served_oracle": 1.605
+        },
+        "guardrail": {
+          "mean_served": 105.2,
+          "mean_utilization": 0.9563636363636364,
+          "worst_group_coverage": 0.5346278823943937,
+          "mean_ex_post_min_fill": 0.46534586677473766,
+          "minimum_ex_ante_group_fill": 0.6182064819791575,
+          "mean_gap_to_clairvoyant_served_oracle": 1.605
+        },
+        "static_expected_reservation": {
+          "mean_served": 103.285,
+          "mean_utilization": 0.9389545454545454,
+          "worst_group_coverage": 0.4642367771992327,
+          "mean_ex_post_min_fill": 0.5289819040099039,
+          "minimum_ex_ante_group_fill": 0.5472864512167753,
+          "mean_gap_to_clairvoyant_served_oracle": 3.52
+        }
+      }
+    },
+    {
+      "budget": 137,
+      "policies": {
+        "fcfs": {
+          "mean_served": 128.2675,
+          "mean_utilization": 0.9362591240875914,
+          "worst_group_coverage": 0.6520051746442432,
+          "mean_ex_post_min_fill": 0.3675414657370093,
+          "minimum_ex_ante_group_fill": 0.7290783149561776,
+          "mean_gap_to_clairvoyant_served_oracle": 0
+        },
+        "projected_proportional": {
+          "mean_served": 127.4325,
+          "mean_utilization": 0.9301642335766424,
+          "worst_group_coverage": 0.6508241005363504,
+          "mean_ex_post_min_fill": 0.6225670372431137,
+          "minimum_ex_ante_group_fill": 0.7369428635464821,
+          "mean_gap_to_clairvoyant_served_oracle": 0.835
+        },
+        "guardrail": {
+          "mean_served": 127.4325,
+          "mean_utilization": 0.9301642335766424,
+          "worst_group_coverage": 0.6502760051677563,
+          "mean_ex_post_min_fill": 0.624250417607201,
+          "minimum_ex_ante_group_fill": 0.7367162503510718,
+          "mean_gap_to_clairvoyant_served_oracle": 0.835
+        },
+        "static_expected_reservation": {
+          "mean_served": 121.8525,
+          "mean_utilization": 0.8894343065693431,
+          "worst_group_coverage": 0.5493090083388795,
+          "mean_ex_post_min_fill": 0.6228740243811819,
+          "minimum_ex_ante_group_fill": 0.6383337680132741,
+          "mean_gap_to_clairvoyant_served_oracle": 6.415
+        }
+      }
+    }
+  ]
+}

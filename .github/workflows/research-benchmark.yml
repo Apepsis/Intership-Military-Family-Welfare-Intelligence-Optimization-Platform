@@ -23,7 +23,12 @@ jobs:
       - name: Acquire aggregate public data
         id: acquire
         continue-on-error: true
-        run: python -m welfare.acquire --source all
+        run: |
+          if test -f data/processed/madrid_2024_daily.csv && test -f data/processed/nyc_2024_daily.csv; then
+            echo "Reusing committed public snapshots for reproducibility"
+          else
+            python -m welfare.acquire --source all
+          fi
       - name: Run real-data benchmarks if available
         run: |
           set -e
@@ -31,6 +36,15 @@ jobs:
             file="data/processed/${source}_2024_daily.csv"
             if test -f "$file"; then
               python -m welfare.benchmark --panel "$file" --out "results/$source"
+            fi
+          done
+      - name: Run sequential allocation benchmarks
+        run: |
+          python -m welfare.online --out results/online_synthetic.json
+          for source in madrid nyc; do
+            file="data/processed/${source}_2024_daily.csv"
+            if test -f "$file"; then
+              python -m welfare.online --panel "$file" --out "results/online_${source}.json"
             fi
           done
       - name: Commit data provenance and measured outcomes

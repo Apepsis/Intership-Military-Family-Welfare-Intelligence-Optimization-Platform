@@ -49,6 +49,12 @@ class TestModels(unittest.TestCase):
         self.assertEqual(a.status,"optimal");self.assertEqual(b.status,"optimal")
         self.assertAlmostEqual(evaluate(self.d,a.slots,4,alpha=.8)["cvar_unserved"],min(evaluate(self.d,x,4,alpha=.8)["cvar_unserved"] for x in xs))
         self.assertEqual(np.minimum(self.d,b.slots).sum(axis=1).min(),max(np.minimum(self.d,x).sum(axis=1).min() for x in xs))
+    def test_worst_zero_day_tie_break(self):
+        d=np.array([[0,0],[4,3],[2,5]])
+        a=solve(d,4,objective="worst")
+        self.assertEqual(a.status,"optimal")
+        self.assertEqual(a.objective,0.)
+        self.assertEqual(np.minimum(d,a.slots).sum(),np.minimum(d,greedy(d,4).slots).sum())
     def test_zero_demand_and_budget(self):
         m=evaluate(np.zeros((2,2),dtype=int),[0,0],0)
         self.assertIsNone(m["overall_coverage"]);self.assertIsNone(m["violation_rate"])
