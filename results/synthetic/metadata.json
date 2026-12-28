@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "threshold": 0.3,
+  "seeds": 5,
+  "quick": false
+}

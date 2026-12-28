@@ -1,0 +1,19 @@
+{
+  "source": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=date_trunc_ymd%28created_date%29+as+day%2C+borough%2C+count%28%2A%29+as+demand&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272025-01-01T00%3A00%3A00%27+AND+borough+in+%28%27BRONX%27%2C%27BROOKLYN%27%2C%27MANHATTAN%27%2C%27QUEENS%27%2C%27STATEN+ISLAND%27%29&%24group=date_trunc_ymd%28created_date%29%2C+borough&%24order=day%2Cborough&%24limit=5000",
+  "raw_sha256": "ec84a5be6c60490b365d35aeecf71f8f8edf6da7ece4162dc31b49721f13fe4b",
+  "aggregate_rows": 1830,
+  "provenance": "NYC Open Data, 311; public municipal requests, not welfare admissions",
+  "dataset": "nyc",
+  "days": 366,
+  "groups": [
+    "BRONX",
+    "BROOKLYN",
+    "MANHATTAN",
+    "QUEENS",
+    "STATEN ISLAND"
+  ],
+  "observed_requests": 3454959,
+  "zero_filled_absent_cells": 0,
+  "aggregate_sha256": "0f4f236771ed2e6cd2aa11a446852bfb5b52279c395b94fc8ce38d428cd246de",
+  "retrieved_utc": "2026-12-28T04:45:04.321511+00:00"
+}

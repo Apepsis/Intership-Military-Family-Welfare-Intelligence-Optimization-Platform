@@ -1,0 +1,1362 @@
+[
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 5034,
+    "method": "equal",
+    "status": "feasible",
+    "time_s": 6.808000000546599e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1007,
+      1007,
+      1007,
+      1007,
+      1006
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 4360.118721461187,
+      "mean_unserved": 4794.397260273972,
+      "utilization": 0.8661340328687301,
+      "overall_coverage": 0.4762806389939541,
+      "worst_group_coverage": 0.3580284594092197,
+      "group_coverage_gap": 0.6419715405907803,
+      "mean_scenario_min_coverage": 0.3650070678529864,
+      "min_scenario_coverage": 0.20996663886572142,
+      "violation_rate": 0.0593607305936073,
+      "cvar_unserved": 6811.58904109589,
+      "group_coverage": [
+        0.5486776557050138,
+        0.3580284594092197,
+        0.5241413567644522,
+        0.44681019182611653,
+        1.0
+      ]
+    },
+    "test": {
+      "mean_served": 4343.72972972973,
+      "mean_unserved": 5637.7972972972975,
+      "utilization": 0.8628783730094816,
+      "overall_coverage": 0.4351768740362264,
+      "worst_group_coverage": 0.3435608278507508,
+      "group_coverage_gap": 0.6564391721492492,
+      "mean_scenario_min_coverage": 0.3322069874071587,
+      "min_scenario_coverage": 0.14841562269712602,
+      "violation_rate": 0.28378378378378377,
+      "cvar_unserved": 8933.135135135135,
+      "group_coverage": [
+        0.4033450608930988,
+        0.3435608278507508,
+        0.49023738364514896,
+        0.4609379832494155,
+        1.0
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -688.4864864864865,
+      -704.4645270270271,
+      -672.0222972972972
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 5034,
+    "method": "proportional",
+    "status": "feasible",
+    "time_s": 4.0378999983659014e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1009,
+      1547,
+      1056,
+      1239,
+      183
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 5033.310502283105,
+      "mean_unserved": 4121.2054794520545,
+      "utilization": 0.9998630318401083,
+      "overall_coverage": 0.5498172172428808,
+      "worst_group_coverage": 0.54964575247593,
+      "group_coverage_gap": 0.0003741350176776903,
+      "mean_scenario_min_coverage": 0.5024929358020166,
+      "min_scenario_coverage": 0.2637219027705175,
+      "violation_rate": 0.0136986301369863,
+      "cvar_unserved": 6225.2831050228315,
+      "group_coverage": [
+        0.5497581365936969,
+        0.5500198874936076,
+        0.54964575247593,
+        0.5497495806083003,
+        0.5498778780976427
+      ]
+    },
+    "test": {
+      "mean_served": 5032.216216216216,
+      "mean_unserved": 4949.310810810811,
+      "utilization": 0.9996456528041747,
+      "overall_coverage": 0.504152941988782,
+      "worst_group_coverage": 0.4041461434370771,
+      "group_coverage_gap": 0.172780219112043,
+      "mean_scenario_min_coverage": 0.4220511617602953,
+      "min_scenario_coverage": 0.14871039056742816,
+      "violation_rate": 0.14864864864864866,
+      "cvar_unserved": 8276.216216216217,
+      "group_coverage": [
+        0.4041461434370771,
+        0.5277940423883928,
+        0.5137848406251234,
+        0.5671322355968478,
+        0.5769263625491201
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 5034,
+    "method": "greedy_none",
+    "status": "optimal",
+    "time_s": 0.011080579999998008,
+    "mip_gap": 0.0,
+    "solver_objective": 5034.0,
+    "slots": [
+      879,
+      1978,
+      1243,
+      934,
+      0
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 5034.0,
+      "mean_unserved": 4120.51598173516,
+      "utilization": 1.0,
+      "overall_coverage": 0.5498925350115396,
+      "worst_group_coverage": 0.0,
+      "group_coverage_gap": 0.7032574902794801,
+      "mean_scenario_min_coverage": 0.0,
+      "min_scenario_coverage": 0.0,
+      "violation_rate": 1.0,
+      "cvar_unserved": 6225.2831050228315,
+      "group_coverage": [
+        0.4792480450515718,
+        0.7032574902794801,
+        0.6469788544768759,
+        0.414419780700688,
+        0.0
+      ]
+    },
+    "test": {
+      "mean_served": 5024.0,
+      "mean_unserved": 4957.527027027027,
+      "utilization": 0.9980135081446166,
+      "overall_coverage": 0.5033297997787806,
+      "worst_group_coverage": 0.0,
+      "group_coverage_gap": 0.6729676024324686,
+      "mean_scenario_min_coverage": 0.0,
+      "min_scenario_coverage": 0.0,
+      "violation_rate": 1.0,
+      "cvar_unserved": 8276.216216216217,
+      "group_coverage": [
+        0.35207577807848445,
+        0.6729676024324686,
+        0.6033204745039695,
+        0.4275234124676803,
+        0.0
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -8.216216216216216,
+      -21.56756756756757,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 5034,
+    "method": "greedy_expected",
+    "status": "optimal",
+    "time_s": 0.005241715000011027,
+    "mip_gap": 0.0,
+    "solver_objective": 5034.0,
+    "slots": [
+      879,
+      1978,
+      1243,
+      834,
+      100
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 5034.0,
+      "mean_unserved": 4120.51598173516,
+      "utilization": 1.0,
+      "overall_coverage": 0.5498925350115396,
+      "worst_group_coverage": 0.30050220917149206,
+      "group_coverage_gap": 0.4027552811079881,
+      "mean_scenario_min_coverage": 0.31061250107699756,
+      "min_scenario_coverage": 0.15384615384615385,
+      "violation_rate": 0.4748858447488584,
+      "cvar_unserved": 6225.2831050228315,
+      "group_coverage": [
+        0.4792480450515718,
+        0.7032574902794801,
+        0.6469788544768759,
+        0.3700493545014709,
+        0.30050220917149206
+      ]
+    },
+    "test": {
+      "mean_served": 5024.0,
+      "mean_unserved": 4957.527027027027,
+      "utilization": 0.9980135081446166,
+      "overall_coverage": 0.5033297997787806,
+      "worst_group_coverage": 0.31607722535451904,
+      "group_coverage_gap": 0.3568903770779495,
+      "mean_scenario_min_coverage": 0.3009265722658369,
+      "min_scenario_coverage": 0.12955047899778924,
+      "violation_rate": 0.5405405405405406,
+      "cvar_unserved": 8276.216216216217,
+      "group_coverage": [
+        0.35207577807848445,
+        0.6729676024324686,
+        0.6033204745039695,
+        0.3817500278351663,
+        0.31607722535451904
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -8.216216216216216,
+      -21.56756756756757,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 5034,
+    "method": "greedy_robust",
+    "status": "optimal",
+    "time_s": 0.00032967499998903804,
+    "mip_gap": 0.0,
+    "solver_objective": 5031.881278538813,
+    "slots": [
+      1148,
+      1569,
+      1088,
+      1034,
+      195
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 5031.881278538813,
+      "mean_unserved": 4122.634703196347,
+      "utilization": 0.9995791177073525,
+      "overall_coverage": 0.5496610949806943,
+      "worst_group_coverage": 0.4587902068999052,
+      "group_coverage_gap": 0.16606135145726592,
+      "mean_scenario_min_coverage": 0.4648065840103609,
+      "min_scenario_coverage": 0.3,
+      "violation_rate": 0.0,
+      "cvar_unserved": 6225.2831050228315,
+      "group_coverage": [
+        0.6248515583571711,
+        0.5578417604896382,
+        0.56630168436914,
+        0.4587902068999052,
+        0.5854578885260298
+      ]
+    },
+    "test": {
+      "mean_served": 5031.405405405405,
+      "mean_unserved": 4950.121621621622,
+      "utilization": 0.9994845858969815,
+      "overall_coverage": 0.5040717108496371,
+      "worst_group_coverage": 0.4598213802435724,
+      "group_coverage_gap": 0.15383828146837025,
+      "mean_scenario_min_coverage": 0.43033252350377055,
+      "min_scenario_coverage": 0.16919675755342667,
+      "violation_rate": 0.12162162162162163,
+      "cvar_unserved": 8276.216216216217,
+      "group_coverage": [
+        0.4598213802435724,
+        0.5352998400177041,
+        0.5291627717140863,
+        0.47329679710019423,
+        0.6136596617119426
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.8108108108108109,
+      -2.1621621621621623,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "equal",
+    "status": "feasible",
+    "time_s": 2.986399999826972e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1465,
+      1465,
+      1465,
+      1464,
+      1464
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 6174.5388127853885,
+      "mean_unserved": 2979.9771689497716,
+      "utilization": 0.8431706695050374,
+      "overall_coverage": 0.6744800954091575,
+      "worst_group_coverage": 0.5208656335993116,
+      "group_coverage_gap": 0.4791343664006884,
+      "mean_scenario_min_coverage": 0.5310093577699695,
+      "min_scenario_coverage": 0.3054628857381151,
+      "violation_rate": 0.0,
+      "cvar_unserved": 4980.589041095891,
+      "group_coverage": [
+        0.7908696875318978,
+        0.5208656335993116,
+        0.7610938536093794,
+        0.64956885722853,
+        1.0
+      ]
+    },
+    "test": {
+      "mean_served": 6162.2972972972975,
+      "mean_unserved": 3819.2297297297296,
+      "utilization": 0.8414990164273245,
+      "overall_coverage": 0.6173701960242772,
+      "worst_group_coverage": 0.4998178875882323,
+      "group_coverage_gap": 0.5001821124117677,
+      "mean_scenario_min_coverage": 0.48330013560227164,
+      "min_scenario_coverage": 0.2159174649963154,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 7102.135135135135,
+      "group_coverage": [
+        0.5867929634641408,
+        0.4998178875882323,
+        0.7072926678340553,
+        0.6701223510200042,
+        1.0
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -1111.6081081081081,
+      -1136.866554054054,
+      -1077.4277027027028
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "proportional",
+    "status": "feasible",
+    "time_s": 2.441600000224753e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1467,
+      2250,
+      1537,
+      1803,
+      266
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7281.374429223744,
+      "mean_unserved": 1873.1415525114155,
+      "utilization": 0.9943157762151774,
+      "overall_coverage": 0.7953860634195564,
+      "worst_group_coverage": 0.7832130409725844,
+      "group_coverage_gap": 0.014451737418410215,
+      "mean_scenario_min_coverage": 0.7305721190229858,
+      "min_scenario_coverage": 0.3834291688447465,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.791840626579332,
+        0.7967027347333047,
+        0.7962785590527414,
+        0.7976647783909946,
+        0.7832130409725844
+      ]
+    },
+    "test": {
+      "mean_served": 7273.905405405405,
+      "mean_unserved": 2707.6216216216217,
+      "utilization": 0.9932958357784248,
+      "overall_coverage": 0.7287367339395884,
+      "worst_group_coverage": 0.587594046008119,
+      "group_coverage_gap": 0.23416191999586444,
+      "mean_scenario_min_coverage": 0.6137784697940407,
+      "min_scenario_coverage": 0.21621223286661753,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.587594046008119,
+        0.7621611902313981,
+        0.7407804826669124,
+        0.8217559660039835,
+        0.8124038954382368
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "greedy_none",
+    "status": "optimal",
+    "time_s": 0.016143403000000944,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730594,
+    "slots": [
+      1446,
+      2240,
+      1544,
+      1845,
+      248
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.07946248360008223,
+      "mean_scenario_min_coverage": 0.7135376096849861,
+      "min_scenario_coverage": 0.3779404077365395,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7815984644225527,
+        0.7934882663787716,
+        0.7995893057889345,
+        0.8149793748429813,
+        0.7355168912428991
+      ]
+    },
+    "test": {
+      "mean_served": 7273.810810810811,
+      "mean_unserved": 2707.7162162162163,
+      "utilization": 0.9932829183136435,
+      "overall_coverage": 0.7287272569733548,
+      "worst_group_coverage": 0.5791826792963464,
+      "group_coverage_gap": 0.2603011948639594,
+      "mean_scenario_min_coverage": 0.6015608146923564,
+      "min_scenario_coverage": 0.2131171702284451,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5791826792963464,
+        0.7588877772603838,
+        0.7440061617052651,
+        0.8394838741603058,
+        0.7654621561592346
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.0945945945945946,
+      -2.1625,
+      1.7972972972972974
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "greedy_expected",
+    "status": "optimal",
+    "time_s": 0.010277247000004763,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730594,
+    "slots": [
+      1446,
+      2240,
+      1544,
+      1845,
+      248
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.07946248360008223,
+      "mean_scenario_min_coverage": 0.7135376096849861,
+      "min_scenario_coverage": 0.3779404077365395,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7815984644225527,
+        0.7934882663787716,
+        0.7995893057889345,
+        0.8149793748429813,
+        0.7355168912428991
+      ]
+    },
+    "test": {
+      "mean_served": 7273.810810810811,
+      "mean_unserved": 2707.7162162162163,
+      "utilization": 0.9932829183136435,
+      "overall_coverage": 0.7287272569733548,
+      "worst_group_coverage": 0.5791826792963464,
+      "group_coverage_gap": 0.2603011948639594,
+      "mean_scenario_min_coverage": 0.6015608146923564,
+      "min_scenario_coverage": 0.2131171702284451,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5791826792963464,
+        0.7588877772603838,
+        0.7440061617052651,
+        0.8394838741603058,
+        0.7654621561592346
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.0945945945945946,
+      -2.1625,
+      1.7972972972972974
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "greedy_robust",
+    "status": "optimal",
+    "time_s": 0.005336064000005081,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730594,
+    "slots": [
+      1446,
+      2240,
+      1544,
+      1845,
+      248
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.07946248360008223,
+      "mean_scenario_min_coverage": 0.7135376096849861,
+      "min_scenario_coverage": 0.3779404077365395,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7815984644225527,
+        0.7934882663787716,
+        0.7995893057889345,
+        0.8149793748429813,
+        0.7355168912428991
+      ]
+    },
+    "test": {
+      "mean_served": 7273.810810810811,
+      "mean_unserved": 2707.7162162162163,
+      "utilization": 0.9932829183136435,
+      "overall_coverage": 0.7287272569733548,
+      "worst_group_coverage": 0.5791826792963464,
+      "group_coverage_gap": 0.2603011948639594,
+      "mean_scenario_min_coverage": 0.6015608146923564,
+      "min_scenario_coverage": 0.2131171702284451,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5791826792963464,
+        0.7588877772603838,
+        0.7440061617052651,
+        0.8394838741603058,
+        0.7654621561592346
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.0945945945945946,
+      -2.1625,
+      1.7972972972972974
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "milp_none_mean",
+    "status": "optimal",
+    "time_s": 0.030140785999975606,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730594,
+    "slots": [
+      1443,
+      2239,
+      1547,
+      1845,
+      249
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7382337605312989,
+      "group_coverage_gap": 0.07674561431168248,
+      "mean_scenario_min_coverage": 0.7147037760287751,
+      "min_scenario_coverage": 0.3771562990067956,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7801196495656915,
+        0.7931668195433182,
+        0.8010010671394721,
+        0.8149793748429813,
+        0.7382337605312989
+      ]
+    },
+    "test": {
+      "mean_served": 7273.540540540541,
+      "mean_unserved": 2707.9864864864867,
+      "utilization": 0.9932460112714108,
+      "overall_coverage": 0.7287001799269732,
+      "worst_group_coverage": 0.5779810554803789,
+      "group_coverage_gap": 0.26150281867992686,
+      "mean_scenario_min_coverage": 0.601696899085989,
+      "min_scenario_coverage": 0.21267501842299188,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5779810554803789,
+        0.7585604359632825,
+        0.7453885955788448,
+        0.8394838741603058,
+        0.7681530838886041
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.36486486486486486,
+      -2.5138513513513514,
+      1.594932432432432
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "milp_expected_mean",
+    "status": "optimal",
+    "time_s": 0.041051374999995005,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730594,
+    "slots": [
+      1443,
+      2239,
+      1548,
+      1845,
+      248
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.07946248360008223,
+      "mean_scenario_min_coverage": 0.7135102473048911,
+      "min_scenario_coverage": 0.3771562990067956,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7801196495656915,
+        0.7931668195433182,
+        0.8014716542563178,
+        0.8149793748429813,
+        0.7355168912428991
+      ]
+    },
+    "test": {
+      "mean_served": 7273.635135135135,
+      "mean_unserved": 2707.891891891892,
+      "utilization": 0.9932589287361921,
+      "overall_coverage": 0.7287096568932068,
+      "worst_group_coverage": 0.5779810554803789,
+      "group_coverage_gap": 0.26150281867992686,
+      "mean_scenario_min_coverage": 0.6012148321594187,
+      "min_scenario_coverage": 0.21267501842299188,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5779810554803789,
+        0.7585604359632825,
+        0.7458494068700381,
+        0.8394838741603058,
+        0.7654621561592346
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.2702702702702703,
+      -2.4594594594594597,
+      1.7033783783783778
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "milp_robust_mean",
+    "status": "optimal",
+    "time_s": 0.03015315400000418,
+    "mip_gap": 0.0,
+    "solver_objective": 7283.059360730593,
+    "slots": [
+      1443,
+      2239,
+      1544,
+      1849,
+      248
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7283.059360730594,
+      "mean_unserved": 1871.4566210045662,
+      "utilization": 0.9945458638168229,
+      "overall_coverage": 0.7955701180992588,
+      "worst_group_coverage": 0.7355168912428991,
+      "group_coverage_gap": 0.08106711271194433,
+      "mean_scenario_min_coverage": 0.7133024240746995,
+      "min_scenario_coverage": 0.3771562990067956,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7801196495656915,
+        0.7931668195433182,
+        0.7995893057889345,
+        0.8165840039548434,
+        0.7355168912428991
+      ]
+    },
+    "test": {
+      "mean_served": 7273.472972972973,
+      "mean_unserved": 2708.054054054054,
+      "utilization": 0.9932367845108526,
+      "overall_coverage": 0.7286934106653778,
+      "worst_group_coverage": 0.5779810554803789,
+      "group_coverage_gap": 0.263160557474726,
+      "mean_scenario_min_coverage": 0.6009320422339995,
+      "min_scenario_coverage": 0.21267501842299188,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5779810554803789,
+        0.7585604359632825,
+        0.7440061617052651,
+        0.8411416129551049,
+        0.7654621561592346
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -0.43243243243243246,
+      -2.6625,
+      1.5814189189189187
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "milp_none_cvar",
+    "status": "optimal",
+    "time_s": 0.030503519000006918,
+    "mip_gap": 0.0,
+    "solver_objective": 3936.283105022831,
+    "slots": [
+      1527,
+      2669,
+      1601,
+      1255,
+      271
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7175.374429223744,
+      "mean_unserved": 1979.1415525114155,
+      "utilization": 0.9798408342515014,
+      "overall_coverage": 0.7838070787729089,
+      "worst_group_coverage": 0.556848848800175,
+      "group_coverage_gap": 0.3555568885387972,
+      "mean_scenario_min_coverage": 0.5662638844524421,
+      "min_scenario_coverage": 0.36429608127721336,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.8195422644788174,
+        0.9124057373389722,
+        0.8255785488329201,
+        0.556848848800175,
+        0.7958643211943247
+      ]
+    },
+    "test": {
+      "mean_served": 7220.824324324324,
+      "mean_unserved": 2760.7027027027025,
+      "utilization": 0.986047292683917,
+      "overall_coverage": 0.7234188020302369,
+      "worst_group_coverage": 0.5744559771380501,
+      "group_coverage_gap": 0.31150015912813833,
+      "mean_scenario_min_coverage": 0.539027903697485,
+      "min_scenario_coverage": 0.22505526897568165,
+      "violation_rate": 0.06756756756756757,
+      "cvar_unserved": 5988.5675675675675,
+      "group_coverage": [
+        0.6116265223274695,
+        0.8859561362661884,
+        0.7702724053032797,
+        0.5744559771380501,
+        0.8244062873739962
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -53.08108108108108,
+      -81.62195945945946,
+      -29.918581081081083
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 7323,
+    "method": "milp_none_worst",
+    "status": "optimal",
+    "time_s": 0.030838823000010507,
+    "mip_gap": 0.0,
+    "solver_objective": 6418.0,
+    "slots": [
+      1362,
+      2199,
+      1522,
+      1977,
+      263
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7275.365296803653,
+      "mean_unserved": 1879.150684931507,
+      "utilization": 0.993495192790339,
+      "overall_coverage": 0.7947296516079346,
+      "worst_group_coverage": 0.7386978960497719,
+      "group_coverage_gap": 0.12752222988930084,
+      "mean_scenario_min_coverage": 0.7110278900525719,
+      "min_scenario_coverage": 0.35598536330371144,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3936.2831050228315,
+      "group_coverage": [
+        0.7386978960497719,
+        0.7800865308905538,
+        0.7891294376008613,
+        0.8662201259390727,
+        0.7754740799692637
+      ]
+    },
+    "test": {
+      "mean_served": 7255.310810810811,
+      "mean_unserved": 2726.2162162162163,
+      "utilization": 0.9907566312728132,
+      "overall_coverage": 0.7268738331485325,
+      "worst_group_coverage": 0.5455372124492558,
+      "group_coverage_gap": 0.3457448134560057,
+      "mean_scenario_min_coverage": 0.587448994792793,
+      "min_scenario_coverage": 0.20073691967575535,
+      "violation_rate": 0.08108108108108109,
+      "cvar_unserved": 5987.216216216217,
+      "group_coverage": [
+        0.5455372124492558,
+        0.7454667840792258,
+        0.7338683132990139,
+        0.8912820259052615,
+        0.8049290961899881
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -18.594594594594593,
+      -29.480405405405403,
+      -9.351013513513513
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 9154,
+    "method": "equal",
+    "status": "feasible",
+    "time_s": 3.505200001541198e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1831,
+      1831,
+      1831,
+      1831,
+      1830
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 7460.356164383562,
+      "mean_unserved": 1694.1598173515981,
+      "utilization": 0.8149831947108982,
+      "overall_coverage": 0.8149372593011209,
+      "worst_group_coverage": 0.6509931570787302,
+      "group_coverage_gap": 0.3490068429212698,
+      "mean_scenario_min_coverage": 0.6636821660762842,
+      "min_scenario_coverage": 0.38177648040033363,
+      "violation_rate": 0.0,
+      "cvar_unserved": 3517.917808219178,
+      "group_coverage": [
+        0.931297348838483,
+        0.6509931570787302,
+        0.9184268130081688,
+        0.809294287358278,
+        1.0
+      ]
+    },
+    "test": {
+      "mean_served": 7541.8378378378375,
+      "mean_unserved": 2439.689189189189,
+      "utilization": 0.8238844043956562,
+      "overall_coverage": 0.7555795638700139,
+      "worst_group_coverage": 0.6241706969603363,
+      "group_coverage_gap": 0.37582930303966366,
+      "mean_scenario_min_coverage": 0.6037331676724693,
+      "min_scenario_coverage": 0.2698599852616065,
+      "violation_rate": 0.013513513513513514,
+      "cvar_unserved": 5644.27027027027,
+      "group_coverage": [
+        0.7151177266576455,
+        0.6241706969603363,
+        0.8716377233289008,
+        0.8336756027859908,
+        1.0
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      -1204.5405405405406,
+      -1280.5070945945945,
+      -1110.6807432432431
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 9154,
+    "method": "proportional",
+    "status": "feasible",
+    "time_s": 2.3154000018621446e-05,
+    "mip_gap": null,
+    "solver_objective": null,
+    "slots": [
+      1834,
+      2812,
+      1921,
+      2254,
+      333
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 8620.95890410959,
+      "mean_unserved": 533.5570776255707,
+      "utilization": 0.941769598438889,
+      "overall_coverage": 0.941716516887391,
+      "worst_group_coverage": 0.9182880979170669,
+      "group_coverage_gap": 0.029687070852636444,
+      "mean_scenario_min_coverage": 0.8880375240690165,
+      "min_scenario_coverage": 0.4793518034500784,
+      "violation_rate": 0.0,
+      "cvar_unserved": 2110.6712328767126,
+      "group_coverage": [
+        0.932001902044698,
+        0.9427613581940533,
+        0.9461771926864108,
+        0.9479751687697033,
+        0.9182880979170669
+      ]
+    },
+    "test": {
+      "mean_served": 8746.378378378378,
+      "mean_unserved": 1235.1486486486488,
+      "utilization": 0.9554706552740199,
+      "overall_coverage": 0.8762565441836474,
+      "worst_group_coverage": 0.7160108254397834,
+      "group_coverage_gap": 0.24938697001504317,
+      "mean_scenario_min_coverage": 0.7654246061932836,
+      "min_scenario_coverage": 0.2703021370670597,
+      "violation_rate": 0.013513513513513514,
+      "cvar_unserved": 4313.270270270271,
+      "group_coverage": [
+        0.7160108254397834,
+        0.9187271495027639,
+        0.9066001342935763,
+        0.9653977954548266,
+        0.9349051768323936
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 9154,
+    "method": "greedy_none",
+    "status": "optimal",
+    "time_s": 0.019976133000000118,
+    "mip_gap": 0.0,
+    "solver_objective": 8623.561643835616,
+    "slots": [
+      1801,
+      2825,
+      1958,
+      2241,
+      329
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 8623.561643835616,
+      "mean_unserved": 530.9543378995434,
+      "utilization": 0.9420539265715114,
+      "overall_coverage": 0.9420008289942484,
+      "worst_group_coverage": 0.912387826230138,
+      "group_coverage_gap": 0.04406860524596068,
+      "mean_scenario_min_coverage": 0.8855998387058023,
+      "min_scenario_coverage": 0.47072660742289596,
+      "violation_rate": 0.0,
+      "cvar_unserved": 2110.6712328767126,
+      "group_coverage": [
+        0.923549753157419,
+        0.9451722094599531,
+        0.9564564314760987,
+        0.9451083124650507,
+        0.912387826230138
+      ]
+    },
+    "test": {
+      "mean_served": 8749.418918918918,
+      "mean_unserved": 1232.1081081081081,
+      "utilization": 0.9558028095825779,
+      "overall_coverage": 0.8765611609554407,
+      "worst_group_coverage": 0.7060189445196211,
+      "group_coverage_gap": 0.25720770796142,
+      "mean_scenario_min_coverage": 0.7597601538153819,
+      "min_scenario_coverage": 0.2654384672070744,
+      "violation_rate": 0.013513513513513514,
+      "cvar_unserved": 4314.378378378378,
+      "group_coverage": [
+        0.7060189445196211,
+        0.9213643216427922,
+        0.919621344779008,
+        0.9632266524810411,
+        0.9294378950965317
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      3.0405405405405403,
+      -1.9327702702702703,
+      7.678378378378376
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 9154,
+    "method": "greedy_expected",
+    "status": "optimal",
+    "time_s": 0.014231687999995302,
+    "mip_gap": 0.0,
+    "solver_objective": 8623.561643835616,
+    "slots": [
+      1801,
+      2825,
+      1958,
+      2241,
+      329
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 8623.561643835616,
+      "mean_unserved": 530.9543378995434,
+      "utilization": 0.9420539265715114,
+      "overall_coverage": 0.9420008289942484,
+      "worst_group_coverage": 0.912387826230138,
+      "group_coverage_gap": 0.04406860524596068,
+      "mean_scenario_min_coverage": 0.8855998387058023,
+      "min_scenario_coverage": 0.47072660742289596,
+      "violation_rate": 0.0,
+      "cvar_unserved": 2110.6712328767126,
+      "group_coverage": [
+        0.923549753157419,
+        0.9451722094599531,
+        0.9564564314760987,
+        0.9451083124650507,
+        0.912387826230138
+      ]
+    },
+    "test": {
+      "mean_served": 8749.418918918918,
+      "mean_unserved": 1232.1081081081081,
+      "utilization": 0.9558028095825779,
+      "overall_coverage": 0.8765611609554407,
+      "worst_group_coverage": 0.7060189445196211,
+      "group_coverage_gap": 0.25720770796142,
+      "mean_scenario_min_coverage": 0.7597601538153819,
+      "min_scenario_coverage": 0.2654384672070744,
+      "violation_rate": 0.013513513513513514,
+      "cvar_unserved": 4314.378378378378,
+      "group_coverage": [
+        0.7060189445196211,
+        0.9213643216427922,
+        0.919621344779008,
+        0.9632266524810411,
+        0.9294378950965317
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      3.0405405405405403,
+      -1.9327702702702703,
+      7.678378378378376
+    ]
+  },
+  {
+    "case": "observed",
+    "seed": 1,
+    "budget": 9154,
+    "method": "greedy_robust",
+    "status": "optimal",
+    "time_s": 0.009309622999978728,
+    "mip_gap": 0.0,
+    "solver_objective": 8623.561643835616,
+    "slots": [
+      1801,
+      2825,
+      1958,
+      2241,
+      329
+    ],
+    "groups": [
+      "BRONX",
+      "BROOKLYN",
+      "MANHATTAN",
+      "QUEENS",
+      "STATEN ISLAND"
+    ],
+    "threshold": 0.3,
+    "train": {
+      "mean_served": 8623.561643835616,
+      "mean_unserved": 530.9543378995434,
+      "utilization": 0.9420539265715114,
+      "overall_coverage": 0.9420008289942484,
+      "worst_group_coverage": 0.912387826230138,
+      "group_coverage_gap": 0.04406860524596068,
+      "mean_scenario_min_coverage": 0.8855998387058023,
+      "min_scenario_coverage": 0.47072660742289596,
+      "violation_rate": 0.0,
+      "cvar_unserved": 2110.6712328767126,
+      "group_coverage": [
+        0.923549753157419,
+        0.9451722094599531,
+        0.9564564314760987,
+        0.9451083124650507,
+        0.912387826230138
+      ]
+    },
+    "test": {
+      "mean_served": 8749.418918918918,
+      "mean_unserved": 1232.1081081081081,
+      "utilization": 0.9558028095825779,
+      "overall_coverage": 0.8765611609554407,
+      "worst_group_coverage": 0.7060189445196211,
+      "group_coverage_gap": 0.25720770796142,
+      "mean_scenario_min_coverage": 0.7597601538153819,
+      "min_scenario_coverage": 0.2654384672070744,
+      "violation_rate": 0.013513513513513514,
+      "cvar_unserved": 4314.378378378378,
+      "group_coverage": [
+        0.7060189445196211,
+        0.9213643216427922,
+        0.919621344779008,
+        0.9632266524810411,
+        0.9294378950965317
+      ]
+    },
+    "paired_mean_served_vs_proportional_ci": [
+      3.0405405405405403,
+      -1.9327702702702703,
+      7.678378378378376
+    ]
+  }
+]

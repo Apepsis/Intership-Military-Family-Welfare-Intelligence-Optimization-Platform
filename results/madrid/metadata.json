@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "threshold": 0.3,
+  "seeds": 5,
+  "quick": false,
+  "dataset": "data/processed/madrid_2024_daily.csv",
+  "train_dates": [
+    "2024-01-01",
+    "2024-08-06"
+  ],
+  "validation_dates": [
+    "2024-08-07",
+    "2024-10-18"
+  ],
+  "test_dates": [
+    "2024-10-19",
+    "2024-12-31"
+  ],
+  "observed_requests": 95401,
+  "n_groups": 21,
+  "validation_note": "reserved, not used for parameter selection in this run"
+}
